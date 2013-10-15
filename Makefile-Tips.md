@@ -2,7 +2,7 @@
 
 Choose the available version of a program in `$PATH`:
 
-    GZCAT := $(shell { command -v gzcat || command -v zcat } 2>/dev/null)
+    GZCAT := $(shell (command -v gzcat || command -v zcat) 2>/dev/null)
 
 
 ## Make Directories with Make
