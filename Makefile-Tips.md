@@ -20,4 +20,4 @@ Also, [order-only prerequisites](http://www.gnu.org/software/make/manual/html_no
     dir:
         mkdir -p dir/
 
-This will create `dir/` the first time, but the target `dir/target` won't be updated when `dir`'s timestamp changes/
+This will create `dir/` the first time, but the target `dir/target` won't be updated when `dir`'s timestamp changes.
