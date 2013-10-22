@@ -26,6 +26,8 @@ I use:
         fi
     }
 
+Note, you may wish to use something other than `-f`, which is for regular files only (i.e. not named pipes). `-e` is more general. There are many other valid [Bash test operations](http://tldp.org/LDP/Bash-Beginners-Guide/html/sect_07_01.html).
+
 ## Check Programs are in Path
 
 Do no use `which` — it is not portable. `command -v` works better. For example:
@@ -44,6 +46,5 @@ Use:
     
     T="$(($(date +%s)-T))"
     echo "[trim.sh] $SAMPLE_NAME took seconds: ${T}"
-
 
 
