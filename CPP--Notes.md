@@ -26,5 +26,12 @@ There's more info on this [Stackoverflow question](http://stackoverflow.com/ques
 
 ## Smart Pointers
 
-`auto_ptr` is deprecated; use `unique_ptr` (no copying allowed) or `shared_ptr` (reference counted, so deconstruct when number of references is 0; copying allows with `std::move` from `utilities`). Good (though slightly dated) write up at [Smart Pointers - What, Why, Which?](http://ootips.org/yonat/4dev/smart-pointers.html).
+`auto_ptr` is deprecated; use `unique_ptr` (no copying allowed, except through `std::move` from `utilities`) or `shared_ptr` (reference counted, so deconstruct when number of references is 0; copying allowed). Good (though slightly dated) write up at [Smart Pointers - What, Why, Which?](http://ootips.org/yonat/4dev/smart-pointers.html).
 
+Smart pointers are a natural choice in containers with different classes, as mentioned in the discussion above. A container templated for a base class cannot store derived class objects (as containers store by value), so some sort of pointer would be needed to store objects of different class. Standard pointers would require a cleanup, e.g.:
+
+    for (vector<SomeClass*>::iterator it = x.begin(), it != x.end(); ++it) {
+        delete *it;
+    }
+
+This is a lot of work, and is not not exception safe, so smart pointers are preferred.
