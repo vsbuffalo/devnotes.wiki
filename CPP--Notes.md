@@ -64,3 +64,26 @@ Here's an interesting gotcha... `auto_ptr` (less of a concern, since they're dep
     // leave scope, we have memory leak
 
 This is discussed in Scott Meyer's great book *Effective C++* (item 13). Note that Boost has work arounds. Note that Meyers will warns against releasing resources manually with delete is bad: "This Item's guidance to use objects to manage resources suggests that if you're releasing resources manually (e.g. using `delete` other than in a resource-managing class), you're doing something wrong." He advocates the use of resource-managing classes to do this.
+
+## Returning Shared Pointers
+
+Another subtle point about resource management and shared pointers: return shared pointers by value, not references. Consider:
+
+    shared_ptr<SomeClass> MakeSmartClass() {
+        return shared_ptr<SomeClass> (new SmartClass());
+    }
+
+If we instead returned a reference to `SmartClass`, it's not guaranteed the reference counting mechanism of the `shared_ptr` would be updated (I believe since the copy constructor is not called). This can create problems.
+
+## Pass By Value vs Reference
+
+Passing locals by reference is just bad (as it is in C). This is stupid:
+
+    int &NumberGetter() {
+        int i = 23; // this won't exist outside of this function body
+        return i;
+    }
+
+This is discussed in [this StackOverflow thread](http://stackoverflow.com/questions/10643563/how-to-return-smart-pointers-shared-ptr-by-reference-or-by-value).
+
+Usually people fall in the pitfall of thinking if I save extra copying calls when I pass an argument in a function by reference, won't I get some efficiency gains by returning references? Scott Meyers talks about this in Item 21. There's also a terrific article on this topic on C++Next [Want Speed? Pass by Value](http://cpp-next.com/archive/2009/08/want-speed-pass-by-value/).
