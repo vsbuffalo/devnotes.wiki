@@ -35,3 +35,23 @@ Smart pointers are a natural choice in containers with different classes, as men
     }
 
 This is a lot of work, and is not not exception safe, so smart pointers are preferred.
+
+## Containers and Smart Pointers
+
+Some neat subtle points about storing pointers in STL containers. 
+
+First, as mentioned above, storing regular "dumb" pointers can be very harmful. They can create both **dangling pointers** or **memory leaks**. Consider:
+
+    std::vector<SomeClass*> x;
+    x.push_back(new SomeClass());
+    x.pop_back(); // note: delete not called! This creates a memory leak!
+    // or
+    x.push_back(new SomeClass());
+    delete x.back(); // without pop_back after, this creates a dangling pointer!
+
+`auto_ptr`s are deprecated in C++11, so I won't discuss their limitations as a smart pointer for containers. See the [C++ FAQ](http://www.parashift.com/c++-faq-lite/container-of-smart-ptr.html) or [this StackOverflow Question](http://stackoverflow.com/questions/111478/why-is-it-wrong-to-use-stdauto-ptr-with-standard-containers#111511) for more information. A better solution is the `shared_ptr`:
+
+    typedef shared_ptr<SomeClass> SomeClassPtr;
+    std::vector<SomeClassPtr> x;
+
+Note that as containers that handle dynamic memory allocation, there's a lot of copying of objects that could occur behind the scenes, as part of the container implementation. `shared_ptr` allows for this. There's a nice story about this issue in [Dr. Dobbs](http://www.drdobbs.com/collecting-shared-objects/184401839) too.
