@@ -55,3 +55,12 @@ First, as mentioned above, storing regular "dumb" pointers can be very harmful. 
     std::vector<SomeClassPtr> x;
 
 Note that as containers that handle dynamic memory allocation, there's a lot of copying of objects that could occur behind the scenes, as part of the container implementation. `shared_ptr` allows for this. There's a nice story about this issue in [Dr. Dobbs](http://www.drdobbs.com/collecting-shared-objects/184401839) too.
+
+## Shared Pointers Calling Destructors 
+
+Here's an interesting gotcha... `auto_ptr` (less of a concern, since they're deprecated; may apply for `unique_ptr`s) and `shared_ptr`s use `delete` in their destructors, *not* `delete[]`. Consequently, using these with dynamically allocated arrays will not work as expected:
+
+    std::shared_ptr<std::string> stringy(new std::string[10]); 
+    // leave scope, we have memory leak
+
+This is discussed in Scott Meyer's great book *Effective C++* (item 13). Note that Boost has work arounds. Note that Meyers will warns against releasing resources manually with delete is bad: "This Item's guidance to use objects to manage resources suggests that if you're releasing resources manually (e.g. using `delete` other than in a resource-managing class), you're doing something wrong." He advocates the use of resource-managing classes to do this.
