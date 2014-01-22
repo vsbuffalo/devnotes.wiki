@@ -90,7 +90,7 @@ Usually people fall in the pitfall of thinking if I save extra copying calls whe
 
 ## Pimpl Idiom
 
-Pimpl is an C++ idiom in which the implementation of a class is separated from the interface. The implementation is instead an implementation class, pointed at with an [opaque pointer](http://en.wikipedia.org/wiki/Pimpl) — a pointer at the implementation or `pimpl`. Herb Sutter [introduces](http://www.gotw.ca/publications/mill04.htm) and [expands on it](http://www.gotw.ca/publications/mill05.htm)
+Pimpl is an C++ idiom in which the implementation of a class is separated from the interface. The implementation is instead an implementation class, pointed at with an [opaque pointer](http://en.wikipedia.org/wiki/Pimpl) — a pointer at the implementation or `pimpl`. Herb Sutter [introduces](http://www.gotw.ca/publications/mill04.htm) and [expands on it](http://www.gotw.ca/publications/mill05.htm). In design patterns, this is related to the [bridge pattern](http://en.wikipedia.org/wiki/Bridge_pattern). A large advantage of Pimpl is that when the implementation changes, all code using the interface class does *not* need to be recompiled. In contrast, without this interface/implementation separation, all modules uses a changed class would need to be recompiled. 
 
 ## Forward Declaration
 
