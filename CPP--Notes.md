@@ -87,3 +87,11 @@ Passing locals by reference is just bad (as it is in C). This is stupid:
 This is discussed in [this StackOverflow thread](http://stackoverflow.com/questions/10643563/how-to-return-smart-pointers-shared-ptr-by-reference-or-by-value).
 
 Usually people fall in the pitfall of thinking if I save extra copying calls when I pass an argument in a function by reference, won't I get some efficiency gains by returning references? Scott Meyers talks about this in Item 21. There's also a terrific article on this topic on C++Next [Want Speed? Pass by Value](http://cpp-next.com/archive/2009/08/want-speed-pass-by-value/).
+
+## Pimpl Idiom
+
+Pimpl is an C++ idiom in which the implementation of a class is separated from the interface. The implementation is instead an implementation class, pointed at with an [opaque pointer](http://en.wikipedia.org/wiki/Pimpl) — a pointer at the implementation or `pimpl`. Herb Sutter [introduces](http://www.gotw.ca/publications/mill04.htm) and [expands on it](http://www.gotw.ca/publications/mill05.htm)
+
+## Forward Declaration
+
+Some interesting discussion on [forward declarations](http://stackoverflow.com/questions/4757565/c-forward-declaration) on StackOverflow.
