@@ -95,3 +95,19 @@ Pimpl is an C++ idiom in which the implementation of a class is separated from t
 ## Forward Declaration
 
 Some interesting discussion on [forward declarations](http://stackoverflow.com/questions/4757565/c-forward-declaration) on StackOverflow.
+
+## Clang Warnings
+
+In general, all Clang compilations should use `-Wextra`. See this excellent post on [programmers.stackexchange.com](http://programmers.stackexchange.com/questions/122608/clang-warning-flags-for-objective-c-development/124574#124574) by a Google Clang developer. 
+
+## Ignoring arguments or Returns
+
+As a matter of being explicit (and avoiding Clang's `unused parameter` warning when compiling with `-Wextra`), it's good to static cast ignored returns or parameters to void. For example:
+
+    int f();
+    void foo(int some_param) {
+        static_cast<void> (f()); // explicitly ignore return
+        static_cast<void> (some_param); // explicitly ignore parameter
+        // do stuff
+    }
+
