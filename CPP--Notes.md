@@ -111,3 +111,7 @@ As a matter of being explicit (and avoiding Clang's `unused parameter` warning w
         // do stuff
     }
 
+
+## Using C++'s type system to solve problems at compile-time
+
+Stroustrup has a great example of how templates and types can be used to solve problems. The [Mars Climate Orbiter](http://en.wikipedia.org/wiki/Mars_Climate_Orbiter#Cause_of_failure) crashed due to inconsistencies in units in calculations. Stroustrup solves this problem using types in [this article](http://www.stroustrup.com/Software-for-infrastructure.pdf).
