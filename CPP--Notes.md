@@ -121,3 +121,7 @@ Stroustrup has a great example of how templates and types can be used to solve p
 ## User-defined Literals
 
 See [this page](http://akrzemi1.wordpress.com/2012/08/12/user-defined-literals-part-i/) for an example.
+
+## C++11 Style
+
+Stroustrup's talk on [C++11 Style](http://www.youtube.com/watch?v=0iWb_qi2-uI).
