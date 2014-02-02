@@ -11,3 +11,9 @@
  - [vim-multiple-cursors](https://github.com/terryma/vim-multiple-cursors#quick-start)
  - [LaTeX-Box](https://github.com/LaTeX-Box-Team/LaTeX-Box/) (though there is better info in `:help latex-box`)
 
+## Todo List
+
+There are a few annoyances I still need to work on optimizing:
+
+ - Emacs `M-q` does really nice word wrapping. This can be used in normal mode with `gqq` or better, `gqip`. However, this changes cursor position, which is a bad side effect.
+ - Overwriting the default register. This where I like emacs approach of using a kill ring, rather than a set of registers. 
