@@ -8,4 +8,5 @@
 ## Help Pages
 
  - [vim-multiple-cursors](https://github.com/terryma/vim-multiple-cursors#quick-start)
- - [LaTeX-Box](https://github.com/LaTeX-Box-Team/LaTeX-Box/) (though there is better info in `:help latex-box`
+ - [LaTeX-Box](https://github.com/LaTeX-Box-Team/LaTeX-Box/) (though there is better info in `:help latex-box`)
+
