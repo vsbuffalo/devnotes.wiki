@@ -34,7 +34,21 @@ Then, start tmux with:
 
     $ tmux new-session -s r-devel
 
-and navigate to an R file. Open it with `vim your-file.R` (note too that MacVim would work here too — tmux allows for this, but your system clipboard will break since it's running from within tmux). Enter some lines of R, and then start your R session with `,rf`, which should split your 
+and navigate to an R file. Open it with `vim your-file.R` (note too that MacVim would work here too — tmux allows for this, but your system clipboard will break since it's running from within tmux). Enter some lines of R, and then start your R session with `,rf`, which should split your windows:
 
+![Vim and Tmux emulate an R IDE](http://i.imgur.com/1ML8izs.png)
+
+Now, the follow commands are useful in sending commands to R:
+
+    ,l — send current line
+    ,fd — send function on current line (and body below) to R
+   
+There are many more in [Vim-R-plugin's documentation](http://www.lepem.ufc.br/jaa/r-plugin.html#r-plugin-use).
+
+Note that shifting your cursor to the command prompt is down with your tmux command. I've swapped the default `C-b` to GNU Screen's default `C-a`, so I shift focus with `C-a o`.
 
 One advantage that this approach has over Emacs ESS is that if you need to restart Vim, R is running completely externally. Your R session will persist after closing Vim. At this point though, I'm not sure how to tell Vim (through Vim-R-plugin) to use an existing R session.
+
+Overall, this solution works, but still lacks features compared to ESS and is buggy (likely due to a much smaller community). RStudio is a better overall environment for R development, but lacks a good editor (even with their Vim bindings). Hopefully better solutions for Vim R users will be developed in the future.
+
+Please feel free to update this document with solutions that work for you, or tweet me at [vsbuffalo](http://twitter.com/vsbuffalo).
