@@ -42,6 +42,8 @@ Now, the follow commands are useful in sending commands to R:
 
     ,l — send current line
     ,fd — send function on current line (and body below) to R
+    ,se — send current selection (and echo)
+    ,pe — send current paragraph (and echo)
    
 There are many more in [Vim-R-plugin's documentation](http://www.lepem.ufc.br/jaa/r-plugin.html#r-plugin-use).
 
