@@ -6,7 +6,7 @@ Emacs uses [ESS](http://ess.r-project.org/) (Emacs Speaks Statistics) for this â
 
 There's an existing Vim plugin to communicate with R â€” [Vim-R-plugin](https://github.com/vim-scripts/Vim-R-plugin), but I didn't like its configuration script, which added line to my `~/.vimrc`, `~/.tmux.conf`, and `~/.Rprofile` (luckily these are all kept [in version control](https://github.com/vsbuffalo/dotfiles)). Vim-R-Plugin also has options to use AppleScript, and defaulted to using XTerm in X11. I wanted a more minimal configuration.
 
-## Installation
+## Installation and Basic Usage
 
 Requires: 
 
