@@ -5,7 +5,7 @@
 - [Most productive Vim shortcuts](http://stackoverflow.com/questions/1218390/what-is-your-most-productive-shortcut-with-vim/1220118#1220118)
 - [Vim Spell Checking](http://robots.thoughtbot.com/vim-spell-checking)
 - [Fonts for Powerline](https://github.com/Lokaltog/powerline-fonts.git)
-- [Unix as an IDE](http://blog.sanctum.geek.nz/unix-as-ide-editing/) with a special on [editing](http://blog.sanctum.geek.nz/unix-as-ide-editing/)
+- [Unix as an IDE](http://blog.sanctum.geek.nz/unix-as-ide-editing/) with a section on [editing](http://blog.sanctum.geek.nz/unix-as-ide-editing/)
 
 ## Help Pages
 
