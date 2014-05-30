@@ -20,9 +20,6 @@ to load into R using `read.delim` — which is around 12 minutes. The code use
                             protLSID="NULL", assayLSID="NULL",
                             panelLSID="NULL", QCcode="NULL")
 
-    IUPAC_CODES <- list(A='A', C='C', G='G', T='T', R=c('A', 'G'), Y=c('C', 'T'), S=c('G', 'C'),
-                        W=c('A', 'T'), K=c('G', 'T'), M=c('A', 'C'), B=c('C', 'G', 'T'),
-                        D=c('A', 'G', 'T'), H=c('A', 'C', 'T'), V=c('A', 'C', 'G'), N='N')
     readHapmap <- function(file, nlines) {
                      header <- names(read.delim(file, header=TRUE, nrows=1))
                      samples <- header[-c(1:length(HAPMAP_FIXED_COLS))]
