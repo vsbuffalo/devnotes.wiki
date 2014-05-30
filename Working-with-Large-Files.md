@@ -7,7 +7,7 @@ Let's say that each SNP name is around 50 bytes, each chromosome is around 8 byt
 
 ## Some Real Benchmarks
 
-I have a large file (955,690 x 2065) of genotypes in HapMap format. The size is 417Mb compressed, 3.7Gb uncompressed (with gzip). Skipping some meta information columns, and setting +colClasses+ and +nrows+ this takes:
+I have a large file (955,690 x 2065) of genotypes in HapMap format. The size is 417Mb compressed, 3.7Gb uncompressed (with gzip). Skipping some meta information columns, and setting `colClasses` and `nrows` this takes:
 
           user  system elapsed
        767.237   4.066 772.356
