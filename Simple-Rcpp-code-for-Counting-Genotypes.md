@@ -30,7 +30,7 @@ Rcpp stands out as a simple solution here: this is very easy to code up (it took
       user  system elapsed
      8.427   1.573  10.027
 
-We see we have a clear winner. The whole dataset is 573,392 rows. Overall, this would take `(95.918 / 88662)* 573392 = 620.3178 seconds` or about 10 minutes to complete on all data. Chances are, I'll have to run this code a few times as the analysis changes. In contrast, the Rcpp method takes `(8.427 / 88662)* 573392 = 54.49882` seconds. That's under 6 minutes to code and implement a working, faster solution in Rcpp!
+We see we have a clear winner. The whole dataset is 573,392 rows. Overall, this would take `(95.918 / 88662)* 573392 = 620.3178` seconds or about 10 minutes to complete on all data. Chances are, I'll have to run this code a few times as the analysis changes. In contrast, the Rcpp method takes `(8.427 / 88662)* 573392 = 54.49882` seconds. That's under 6 minutes to code and implement a working, faster solution in Rcpp!
 
 The code is quite easy to understand too:
 
