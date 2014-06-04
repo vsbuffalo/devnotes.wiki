@@ -20,4 +20,39 @@ Where as `apply(chr1g, 1, function(x) table(x, exclude=NULL))` takes:
 
     count <- apply(chr1g, 1, function(x) table(factor(x, levels=c(0, 1, 2, NA)), exclude=NULL))})
 
-But think about this — this has to encode each row as a factor first, which is quite time consuming, *then* still count everything. Indeed, this takes *a long* time:
+This works well, but is also not too fast (chromosome 1 is 15% of our dataset):
+
+      user  system elapsed
+    95.918   5.746 101.861
+
+Rcpp stands out as a simple solution here: this is very easy to code up (it took me literally five minutes). Looking at the timing first:
+
+      user  system elapsed
+     8.427   1.573  10.027
+
+We see we have a clear winner. The code is quite easy to understand too:
+
+    #include <Rcpp.h>
+
+    using namespace Rcpp;
+
+    // [[Rcpp::export]]
+    IntegerVector countGenotypes(IntegerVector x) {
+        // This method is a specialized version of R's table that counts genotypes
+        // encoded as 0, 1, 2 in a vector (and also returns NA) always of length 4,
+        // always as numbers of 0, 1, 2, NA. This allows faster usage with apply, as
+        // we don't need to convert to factor to get all genotype counts, even if
+        // none are present.
+        CharacterVector names = CharacterVector::create("0", "1", "2", "NA");
+        IntegerVector genocounts(4);
+        genocounts.fill(0);
+        for (int i = 0; i < x.length(); i++) {
+                if (!IntegerVector::is_na(x[i])) {
+                        genocounts[x[i]] += 1;
+                } else {
+                        genocounts[3] += 1;
+                }
+        }
+        genocounts.attr("names") = names;
+        return genocounts;
+    }
