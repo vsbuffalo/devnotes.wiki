@@ -6,6 +6,7 @@
 - [Vim Spell Checking](http://robots.thoughtbot.com/vim-spell-checking)
 - [Fonts for Powerline](https://github.com/Lokaltog/powerline-fonts.git)
 - [Unix as an IDE](http://blog.sanctum.geek.nz/unix-as-ide-editing/) with a section on [editing](http://blog.sanctum.geek.nz/unix-as-ide-editing/)
+- [Evil-mode for Emacs Video](https://www.youtube.com/watch?v=Uz_0i27wYbg) great demonstration of Vim's power.
 
 ## Help Pages
 
