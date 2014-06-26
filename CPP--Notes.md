@@ -128,4 +128,4 @@ Stroustrup's talk on [C++11 Style](http://www.youtube.com/watch?v=0iWb_qi2-uI).
 
 ## Compile time type information
 
-Get max of a type `T` in a template with `std::numeric_limits<T>::max();` (see [http://www.cplusplus.com/reference/limits/numeric_limits/](numeric limits). See also `type_traits` — compile time type checking.
+Get max of a type `T` in a template with `std::numeric_limits<T>::max();` (see [http://www.cplusplus.com/reference/limits/numeric_limits/](numeric limits)). See also `type_traits` — compile time type checking.
