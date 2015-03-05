@@ -6,3 +6,15 @@
 > b) all elements of a vector must be the same type.
 
 > Is it correct that b) means that R has to check each element of the vector when the vector is created? If so, I'm wondering why checking each element of the vector when it is created is faster than checking each element of it, one at a time, in the iterations of a loop?
+
+The explanation here is **unboxing**. All values in R *are* vectors. Even values that look like scalars like "cats like milk" and 13 are vectors of length one. In a `for` loop, we usually have code like:
+
+    n <- 10L
+    x <- rnorm(n)
+    y <- rnorm(n)
+    z <- numeric(n)
+    for (i in seq_along(x)) {
+        z[i] <- x[i] + y[i]
+    }
+
+Unboxing refers to grabbing the *i*th element of `x` and `y`, which needs to create a new vector of length 1 for `x` and `y`, add these two together, and then place these into a `z[i]`. There's overheard in extracting these elements into these smaller vectors. Compare this to a language like C which has true scalars; in this case indexing operations directly grab the element at memory address (O(1), [FAF](http://www.urbandictionary.com/define.php?term=Fast+as+fuck)) and add them together. There's no overheard in needing to place them into a vector of length 1. Using a vectorized approach like `z <- x + y` avoids this through faster internal routines. 
