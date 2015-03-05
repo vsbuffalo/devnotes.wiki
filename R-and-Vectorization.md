@@ -17,4 +17,18 @@ The explanation here is **unboxing**. All values in R *are* vectors. Even values
         z[i] <- x[i] + y[i]
     }
 
-Unboxing refers to grabbing the *i*th element of `x` and `y`, which needs to create a new vector of length 1 for `x[i]` and `y[i]`, add these two together, and then place these into a `z[i]`. There's overheard in extracting these elements into these smaller vectors. Compare this to a language like C which has true scalars; in this case indexing operations directly grab the element at memory address (O(1), [FAF](http://www.urbandictionary.com/define.php?term=Fast+as+fuck)) and add them together. There's no overheard in needing to place them into a vector of length 1. Using a vectorized approach like `z <- x + y` avoids this through faster internal routines. 
+Unboxing refers to grabbing the *i*th element of `x` and `y`, which needs to create a new vector of length 1 for `x[i]` and `y[i]`, add these two together, and then place these into a `z[i]`. There's overheard in extracting these elements into these smaller vectors. Compare this to a language like C which has true scalars; in this case indexing operations directly grab the element at memory address (O(1), [FAF](http://www.urbandictionary.com/define.php?term=Fast+as+fuck)) and add them together. There's no overheard in needing to place them into a vector of length 1. Using a vectorized approach like `z <- x + y` avoids this through faster internal routines.
+
+Also, the types of `x[i]` and `y[i]` need to be checked each iteration. Because users can do stupid stuff like:
+
+    n <- 10L
+    x <- rnorm(n)
+    y <- rnorm(n)
+    z <- numeric(n)
+    for (i in seq_along(x)) {
+        if (i > 5)
+            x <- as.character(x)
+        z[i] <- x[i] + y[i]
+    }
+
+Functions like `sum()` and `+` check types immediately, which allows internal code to avoid having to check type each iteration. 
