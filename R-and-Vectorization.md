@@ -32,3 +32,22 @@ Also, the types of `x[i]` and `y[i]` need to be checked each iteration. Because 
     }
 
 Functions like `sum()` and `+` check types immediately, which allows internal code to avoid having to check type each iteration. 
+
+Lastly, R is a dynamic language. The freedom comes at a cost; R can't always make assumptions about things. Here's a bizarre but effective example:
+
+    n <- 10L
+    x <- seq_len(n)
+    y <- seq_len(n)
+    z <- numeric(n)
+    for (i in seq_along(x)) {
+        if (i > 5)
+            `[` <- function(x, i) .Primitive("[")(x, i-1L)
+        z[i] <- x[i] + y[i]
+    }
+
+output:
+
+    > z
+     [1]  2  4  6  8 10 10 12 14 16 18
+
+The language allows for us to redefine `[` after the 5th iteration. There's of course no good reason in the universe why we would need to do this, but the language allows for it and performs as it should. This is a good illustration of why loops can be slow; R *must* look up the `[` function definition *each* iteration. This is costly!! Internal code again can assume this won't happen.
