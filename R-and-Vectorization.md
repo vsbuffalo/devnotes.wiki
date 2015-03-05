@@ -31,7 +31,7 @@ Also, the types of `x[i]` and `y[i]` need to be checked each iteration. Because 
         z[i] <- x[i] + y[i]
     }
 
-Functions like `sum()` and `+` check types immediately, which allows internal code to avoid having to check type each iteration. 
+Functions like `sum()` and `+` check types immediately *on whole vectors at once*, which allows internal code to avoid having to check type each iteration. 
 
 Lastly, R is a dynamic language. The freedom comes at a cost; R can't always make assumptions about things. Here's a bizarre but effective example:
 
