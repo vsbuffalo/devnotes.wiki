@@ -1,3 +1,5 @@
+*This was my response to a question on the Davis R User's Group mailing list about why dataframes can contain lists as columns:*
+
 Dataframes are just R lists with class "data.frame", so there's
 no restriction* what these lists can contain (for better or
 worse).
