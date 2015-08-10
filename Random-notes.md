@@ -1,0 +1,3 @@
+## Writing and Debugging While Loops
+
+This may seem obvious, the but only way to safely write complex while loops properly (in my opinion) is to treat them like [FSM](https://en.wikipedia.org/wiki/Finite-state_machine). Exhausting each state in a `while True` loop and breaking manually out is much safer than `len(some_object)` as a condition. This became clear in a small, yet painful debugging experience writing a recombination backwards simulation, keeping track of ancestral segments (which kept getting lost).
