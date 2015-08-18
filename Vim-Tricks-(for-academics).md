@@ -1,5 +1,8 @@
-## LaTeX
+## Text Objects
 
+Text objects are what make Vim > Emacs in my opinion (and I do like Emacs — [a lot](https://github.com/vsbuffalo/.emacs.d)). [This article](http://blog.carbonfive.com/2011/10/17/vim-text-objects-the-definitive-guide/) does a terrific job introducing them.
+
+## LaTeX
 There are two options: [LaTeX-Box](https://github.com/LaTeX-Box-Team/LaTeX-Box) and [vimtex](https://github.com/lervag/vimtex). I went with vimtex because it's newer. There's nice features like scanning of `*.bib` files and then autocompleting BibTeX citation keys:
 
 ![](https://raw.githubusercontent.com/vsbuffalo/devnotes/master/images/citep.png)
