@@ -7,3 +7,5 @@ There are two options: [LaTeX-Box](https://github.com/LaTeX-Box-Team/LaTeX-Box) 
 Vimtex likes folding -- you can open folds with `zo` and close them with `zc`. You can also move efficiently between sections with `]]` (forward) and `[[`.
 
 **Quickly changing environments**: `cse` for *c*hange *s*urronding *e*nvironment.
+
+**Commands** are run through the *local leader*, which is by default `\`. For example, `\lt` opens the table of contents.
