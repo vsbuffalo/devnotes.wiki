@@ -1,3 +1,9 @@
+## Why Vim?
+
+This is probably the best essay on the subject: https://medium.com/@mkozlows/why-atom-cant-replace-vim-433852f4b4d1
+
+Also, this too: http://stackoverflow.com/questions/1218390/what-is-your-most-productive-shortcut-with-vim/1220118#1220118
+
 ## Text Objects
 
 Text objects are what make Vim > Emacs in my opinion (and I do like Emacs — [a lot](https://github.com/vsbuffalo/.emacs.d)). [This article](http://blog.carbonfive.com/2011/10/17/vim-text-objects-the-definitive-guide/) does a terrific job introducing them.
