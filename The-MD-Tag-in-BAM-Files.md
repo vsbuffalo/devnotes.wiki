@@ -12,7 +12,7 @@ like:
 
     10A3T0T10
 
-Here, there are threee SNPs:
+Here, there are three SNPs:
 
 1. 11 bases in from the *aligned portion of the read*, the reference
    has an A and the read has what ever base is at the 10th position
