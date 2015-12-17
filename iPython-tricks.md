@@ -16,3 +16,10 @@ Change the configuration:
 
 or add this to your [ipython configuration](https://github.com/vsbuffalo/dotfiles/blob/master/ipython-profile-default/ipython_config.py#L14).
 
+## Slots and xreload
+
+There appears to be an issue with classes that use `__slots__` and `xreload`, which I believe is used by iPython. Here's [a quick note here](http://posted-stuff.blogspot.com/2010/09/roguelike-mud-progress-4.html). My error:
+
+    *** TypeError: descriptor 'segments' for 'Individual' objects doesn't apply to 'Individual' objec
+
+Commenting out `__slots__` solves this issue, but is rather annoying.
