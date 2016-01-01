@@ -7,4 +7,4 @@
 
  - John McPhee on [Las Vegas's pleistocene "fossil water"](http://archives.newyorker.com/?i=1993-04-26#folio=120).
 
- - Franzen's *[My Birding Problem](http://www.newyorker.com/magazine/2005/08/08/my-bird-problem)* is honestly one of the best articles I've ever read.
+ - Franzen's *[My Bird Problem](http://www.newyorker.com/magazine/2005/08/08/my-bird-problem)* is honestly one of the best articles I've ever read.
