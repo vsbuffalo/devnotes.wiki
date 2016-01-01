@@ -4,3 +4,5 @@
  - Red knots, a stunning migratory shorebird, is facing [declining population sizes](http://www.nytimes.com/2012/06/06/nyregion/red-knots-horseshoe-crabs-and-fight-to-survive-in-delaware-bay.html) due to overharvesting of horseshow crabs (which provide calorie-rich eggs the migrating flocks of knots feed on).
 
  - Franzen has also written terrific articles on the unrestricted hunting of migratory songbirds in the Mediterranean in a [New Yorker](http://www.newyorker.com/magazine/2010/07/26/emptying-the-skies) piece and a [National Geoegraphic](ngm.nationalgeographic.com/2013/07/songbird-migration/franzen-text) piece. This lead to his involvement in a documentary of environmental activists entitled [Emptying the Skies](http://www.nytimes.com/2015/04/22/movies/review-emptying-the-skies-follows-the-rescue-of-songbirds-at-most-any-cost.html).
+
+ - John McPhee on [Las Vegas's "fossil water"](http://archives.newyorker.com/?i=1993-04-26#folio=120).
