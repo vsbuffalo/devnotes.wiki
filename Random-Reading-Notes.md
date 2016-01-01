@@ -6,3 +6,5 @@
  - Franzen has also written terrific articles on the unrestricted hunting of migratory songbirds in the Mediterranean in a [New Yorker](http://www.newyorker.com/magazine/2010/07/26/emptying-the-skies) piece and a [National Geoegraphic](ngm.nationalgeographic.com/2013/07/songbird-migration/franzen-text) piece. This lead to his involvement in a documentary of environmental activists entitled [Emptying the Skies](http://www.nytimes.com/2015/04/22/movies/review-emptying-the-skies-follows-the-rescue-of-songbirds-at-most-any-cost.html).
 
  - John McPhee on [Las Vegas's pleistocene "fossil water"](http://archives.newyorker.com/?i=1993-04-26#folio=120).
+
+ - Franzen's *[My Birding Problem](http://www.newyorker.com/magazine/2005/08/08/my-bird-problem)* is honestly one of the best articles I've ever read.
