@@ -1,7 +1,7 @@
 
 ## Darwinism
 
- - Great account of Darwin's writing style, e.g. 
+ - Great account of Darwin's writing style in *[Rewriting Nature](http://www.newyorker.com/magazine/2006/10/23/rewriting-nature)*, e.g. 
 
  > Few documents are more fun to read than his notebooks of the eighteen-thirties, where his ideas about evolution are already alive, and you see his mind at work, unafraid. Plato, he writes, says in Phaedo “that our ‘necessary ideas’ arise from the preexistence of the soul, are not derivable from experience.—read monkeys for preexistence.” Read monkeys for preexistence. Metaphysics is instantly collapsed into biology. 
 
