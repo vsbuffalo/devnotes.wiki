@@ -8,3 +8,4 @@ Things I've learned (often the hard way), from modeling probabilistic things on 
 
 4. Beware of vectorization (R) or broadcasting (numpy/python) of variables. Recycling can hurt you, especially when coding up double summations. R's `Vectorize()` is handy. 
 
+5. Don't forget to always go back and reason through the original (true) process each time something doesn't work.
