@@ -9,3 +9,13 @@ Things I've learned (often the hard way), from modeling probabilistic things on 
 4. Beware of vectorization (R) or broadcasting (numpy/python) of variables. Recycling can hurt you, especially when coding up double summations. R's `Vectorize()` is handy. 
 
 5. Don't forget to always go back and reason through the original (true) process each time something doesn't work.
+
+6. Don't forget about correlation in real processes. For example, assigning a label done (very) incorrectly:
+
+        # beware, bad code below!
+        red_balls = [ball for ball in balls if rand.choice(('red', 'blue)) == 'red']
+        blue_balls = [ball for ball in balls if rand.choice(('red', 'blue)) == 'blue']
+
+    What's wrong? The the real process, we're labelling *all* balls as red or blue. These list comprehensions can lose balls, since there's no guarantee that *total = blue + red* (in other words, in the real labeling process total number of red balls is perfectly correlated with the number of blue balls)! Use `assert()` statements liberally to make sure cases aren't lost in code. The correct approach is of course:
+
+        labels = rand.choice(('blue', 'red'), size=ntotal, replace=True)
