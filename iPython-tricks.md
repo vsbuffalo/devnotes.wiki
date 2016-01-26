@@ -22,4 +22,4 @@ There appears to be an issue with classes that use `__slots__` and `xreload`, wh
 
     *** TypeError: descriptor 'segments' for 'Individual' objects doesn't apply to 'Individual' objec
 
-Commenting out `__slots__` solves this issue, but is rather annoying.
+Commenting out `__slots__` solves this issue, but is rather annoying. See also http://svn.python.org/projects/sandbox/trunk/xreload/xreload.py
