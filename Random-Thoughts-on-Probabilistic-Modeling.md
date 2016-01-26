@@ -19,3 +19,5 @@ Things I've learned (often the hard way), from modeling probabilistic things on 
     What's wrong? The the real process, we're labelling *all* balls as red or blue. These list comprehensions can lose balls, since there's no guarantee that *total = blue + red* (in other words, in the real labeling process total number of red balls is perfectly correlated with the number of blue balls)! Use `assert()` statements liberally to make sure cases aren't lost in code. The correct approach is of course:
 
         labels = rand.choice(('blue', 'red'), size=ntotal, replace=True)
+
+7. A basic unit test of all PDF/PMFs is that they sum to one across their domains.
