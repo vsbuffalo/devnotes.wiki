@@ -1,6 +1,4 @@
-## Resources
-
-## Modern C
+## Resources for Modern C
 
 - [How to C in 2016](https://matt.sh/howto-c)
 - Ben Klemens's [21st Century C](http://www.amazon.com/gp/product/1491903899/ref=pd_lpo_sbs_dp_ss_1?pf_rd_p=1944687682&pf_rd_s=lpo-top-stripe-1&pf_rd_t=201&pf_rd_i=1449327141&pf_rd_m=ATVPDKIKX0DER&pf_rd_r=0D12ZT884WQYS6DNVZ0V) is good, though opinated. His book [Modelling with Data](http://modelingwithdata.org/about_the_book.html) is also terrific—using C, the GSL, and his [Apophenia](http://apophenia.info/) library to model data in C. 
