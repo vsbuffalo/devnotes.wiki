@@ -21,3 +21,5 @@ Things I've learned (often the hard way), from modeling probabilistic things on 
         labels = rand.choice(('blue', 'red'), size=ntotal, replace=True)
 
 7. A basic unit test of all PDF/PMFs is that they sum to one across their domains.
+
+8. Beware of high variance tests. For example, if I suspect an algorithm is biased, a test of whether the average converges to the expected value is better than repeating 1000 draws and counting how many times zero appears over 1. The latter event only requires one more success over the mean — essentially these 1000 draws just average out to be a single coin flip—a high variance process.
