@@ -8,6 +8,41 @@ All adjustable `par()` settings should be stored before tinkering with `par()`:
 
 ```R
 opar <- par(no.readonly=TRUE)
-# ... your plot here.
+# ... your plot here ...
 par(opar)
 ```
+
+## Setting up `mfrow`, `mar`, and `oma`
+
+`mfrow`: use when you need to divide a plot into equally-sized columns and rows:
+
+```R
+par(mfrow=c(nrows, ncols))
+```
+
+```R
+par(mfrow=c(2, 2))
+# plot 1
+plot.new()
+box()
+# plot 2
+plot.new()
+box()
+# plot 3
+plot.new()
+box()
+# plot 4
+plot.new()
+box()
+```
+
+The margins look off. We can kill all margins:
+
+```R
+par(mfrow=c(2, 2), mar=c(0, 0, 0, 0))
+for (i in 1:4) {
+  plot.new()
+  box()
+}
+```
+
