@@ -136,3 +136,19 @@ for (i in 1:4) {
   mtext(sprintf("plot %d y-axis", i), side=2, line=2)
 }
 ```
+
+## Subfigure Labels
+
+Many journals require subfigure labels like A, B, etc. Here's how I do it:
+
+```R
+plot(rnorm(100), rnorm(100), bty='n')
+mtext("A",  # the subfigure label
+      font=2,  # make the label bold
+      side=2,  # above the y-axis (side 2)
+      las=1,  # rotate text to be upright
+      at=par("yaxp")[2]*1.10,   # place the text 10% higher than the last tick
+      line=-1.8,  # inset the label
+      cex=1.4,  # make the font size larger
+      col='gray30')  # black is too harsh visually.
+```
