@@ -69,7 +69,7 @@ Or if we care about the margins of the *entire* plot:
 
 
 ```R
-par(mfrow=c(2, 2), omar=c(1, 1, 1, 0))
+par(mfrow=c(2, 2), oma=c(1, 1, 1, 1), mar=c(0, 0, 0, 0))
 for (i in 1:4) {
   plot.new()
   box()
