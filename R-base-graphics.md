@@ -36,6 +36,9 @@ plot.new()
 box()
 ```
 
+
+
+
 The margins look off. We can kill all margins:
 
 ```R
