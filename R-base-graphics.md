@@ -65,5 +65,16 @@ for (i in 1:4) {
 ![](https://raw.githubusercontent.com/vsbuffalo/devnotes/master/images/base-03.png)
 
 
+Or if we care about the margins of the *entire* plot:
 
+
+```R
+par(mfrow=c(2, 2), omar=c(1, 1, 1, 0))
+for (i in 1:4) {
+  plot.new()
+  box()
+}
+```
+
+![](https://raw.githubusercontent.com/vsbuffalo/devnotes/master/images/base-04.png)
 
