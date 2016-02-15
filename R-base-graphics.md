@@ -152,3 +152,5 @@ mtext("A",  # the subfigure label
       cex=1.4,  # make the font size larger
       col='gray30')  # black is too harsh visually.
 ```
+
+![](https://raw.githubusercontent.com/vsbuffalo/devnotes/master/images/base-07.png)
