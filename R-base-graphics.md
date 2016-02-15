@@ -49,6 +49,9 @@ for (i in 1:4) {
 }
 ```
 
+![](https://raw.githubusercontent.com/vsbuffalo/devnotes/master/images/base-02.png)
+
+
 Each margin specified in `mar` is **per plot**. For y- and x- labels, we need more space:
 
 ```R
@@ -58,6 +61,9 @@ for (i in 1:4) {
   box()
 }
 ```
+
+![](https://raw.githubusercontent.com/vsbuffalo/devnotes/master/images/base-03.png)
+
 
 
 
