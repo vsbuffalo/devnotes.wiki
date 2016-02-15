@@ -155,3 +155,24 @@ mtext("A",  # the subfigure label
 ```
 
 ![](https://raw.githubusercontent.com/vsbuffalo/devnotes/master/images/base-07.png)
+
+## EPS output and Plot Development
+
+When drafting plots, I use capital variables to adjust size and other parameters. Finalized plots usually get wrapped in functions.
+
+For example, `CEX <- 1` is good for looking at plots in quartz, but for postscript you usually need to make everything much larger. This can be done by setting everything to `CEX <- 6`. All of your plot functions should use arguments like `cex=CEX`. I find this easier than using `par()`, since if I do wrap the plot code in a function, it's easier to change `CEX` to an argument. 
+
+```R
+setEPS()
+HEIGHT <- 24
+CEX <- 2
+LWD <- 2*CEX
+RATIO <- phi^2
+postscript(graphdir("fig-name"), width=RATIO*HEIGHT, height=HEIGHT)
+# plot code
+dev.off()
+```
+
+
+
+
