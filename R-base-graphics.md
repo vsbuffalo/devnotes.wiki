@@ -173,6 +173,8 @@ postscript(graphdir("fig-name"), width=RATIO*HEIGHT, height=HEIGHT)
 dev.off()
 ```
 
+If there's a cleaner way, let me know.
+
 
 
 
