@@ -37,7 +37,7 @@ box()
 ```
 
 
-
+![](https://raw.githubusercontent.com/vsbuffalo/devnotes/master/images/base-01.png)
 
 The margins look off. We can kill all margins:
 
