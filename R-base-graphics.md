@@ -80,3 +80,59 @@ for (i in 1:4) {
 
 *It's hard to see the margin on the white background, but it's there.*
 
+## Axis Labels
+
+```R
+par(mfrow=c(2, 2), oma=c(1, 1, 1, 1), mar=c(3, 3, 0, 0))
+for (i in 1:4) {
+  plot.new()
+  axis(1)
+  axis(2)
+}
+```
+
+![](https://raw.githubusercontent.com/vsbuffalo/devnotes/master/images/base-05.png)
+
+## Axis Labels
+
+`line` is which margin line (e.g. `mar`) to plot `mtext` label on:
+
+```R
+plot.new()
+axis(1)
+axis(2)
+# line 1
+mtext("y-axis", side=2, col='darkgreen', line=0)
+mtext("x-axis", side=1, col='darkgreen', line=0)
+
+# line 1
+mtext("y-axis", side=2, col='darkblue', line=1)
+mtext("x-axis", side=1, col='darkblue', line=1)
+
+# line 2
+mtext("y-axis", side=2, col='purple', line=2)
+mtext("x-axis", side=1, col='purple', line=2)
+
+# line 3
+mtext("y-axis", side=2, col='orange', line=3)
+mtext("x-axis", side=1, col='orange', line=3)
+
+# line 4
+mtext("y-axis", side=2, col='red', line=-1)
+mtext("x-axis", side=1, col='red', line=-1)
+
+```
+
+![](https://raw.githubusercontent.com/vsbuffalo/devnotes/master/images/base-06.png)
+
+
+```R
+par(mfrow=c(2, 2), oma=c(1, 1, 1, 1), mar=c(3, 3, 0, 0))
+for (i in 1:4) {
+  plot.new()
+  axis(1)
+  mtext(sprintf("plot %d y-axis", i), side=1, line=2)
+  axis(2)
+  mtext(sprintf("plot %d y-axis", i), side=2, line=2)
+}
+```
