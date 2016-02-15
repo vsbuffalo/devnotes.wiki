@@ -78,5 +78,5 @@ for (i in 1:4) {
 
 ![](https://raw.githubusercontent.com/vsbuffalo/devnotes/master/images/base-04.png)
 
-**It's hard to see the margin on the white background, but it's there.**
+*It's hard to see the margin on the white background, but it's there.*
 
