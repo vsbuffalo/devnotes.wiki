@@ -101,7 +101,8 @@ for (i in 1:4) {
 plot.new()
 axis(1)
 axis(2)
-# line 1
+
+# line 0
 mtext("y-axis", side=2, col='darkgreen', line=0)
 mtext("x-axis", side=1, col='darkgreen', line=0)
 
