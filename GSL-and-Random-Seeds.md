@@ -7,6 +7,6 @@ The GSL has a terrific interface for generating psuedo-random numbers (and it's 
  - [global `gsl_rng`](http://www.gnu.org/software/gsl/manual/html_node/Random-number-environment-variables.html)
 
 
-## Seeding:
+## Seeding
 
-    export GSL_RNG_SEED=$(head -1 /dev/urandom |od -N 10 |awk '{print $2}') && your_program
+    export GSL_RNG_SEED=$(head -1 /dev/urandom | od -N 10 | awk '{print $2}') && your_program
