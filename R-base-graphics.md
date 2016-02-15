@@ -46,3 +46,15 @@ for (i in 1:4) {
 }
 ```
 
+Each margin specified in `mar` is **per plot**. For y- and x- labels, we need more space:
+
+```R
+par(mfrow=c(2, 2), mar=c(2, 2, 0, 0))
+for (i in 1:4) {
+  plot.new()
+  box()
+}
+```
+
+
+
