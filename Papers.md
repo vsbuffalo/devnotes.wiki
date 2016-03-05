@@ -9,4 +9,4 @@ a molecular perspective on allelic origins* - Remington (2016)
 
 - 2016-03-04: *Genomic imprinting and the strange case of the insulin-like growth factor II receptor* - Haigh et al. (1991)
 
-- *Pervasive Natural Selection in the Drosophila Genome?* - Sella et al. (2009), again.
+- 2016-03-04: *Pervasive Natural Selection in the Drosophila Genome?* - Sella et al. (2009), again.
