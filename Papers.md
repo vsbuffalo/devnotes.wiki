@@ -12,3 +12,7 @@ a molecular perspective on allelic origins* - Remington (2016)
 - 2016-03-04: *Pervasive Natural Selection in the Drosophila Genome?* - Sella et al. (2009), again.
 
 - 2014-03-05: *More effective drugs lead to harder selective sweeps in the evolution of drug resistance in HIV-1* - Feder et al. (2016). Clever use of ambiguous base calls as proxy for diversity. Want to re-read at some point.
+
+- 2014-03-06: *The population ecology of contemporary adaptations: what empirical studies reveal about the conditions that promote adaptive evolution* - Reznick and Ghalambor
+
+- 2014-03-06: *The limitations of adaptive dynamics as a model of evolution* - Barton and Polechová (2005)
