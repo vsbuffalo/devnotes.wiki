@@ -10,3 +10,5 @@ a molecular perspective on allelic origins* - Remington (2016)
 - 2016-03-04: *Genomic imprinting and the strange case of the insulin-like growth factor II receptor* - Haigh et al. (1991)
 
 - 2016-03-04: *Pervasive Natural Selection in the Drosophila Genome?* - Sella et al. (2009), again.
+
+- 2014-03-05: *More effective drugs lead to harder selective sweeps in the evolution of drug resistance in HIV-1* - Feder et al. (2016). Clever use of ambiguous base calls as proxy for diversity. Want to re-read at some point.
