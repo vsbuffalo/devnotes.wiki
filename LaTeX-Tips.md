@@ -1,12 +1,18 @@
+## VimTeX Tips
+
+ - `tse` toggle starred environment.
+
+## Frustrations
+
 Below is a catalog of frustrations I've encountered with LaTeX. I hope this helps poor souls navigate the utter disaster that is LaTeX. Good-looking technical documentation shouldn't rely on software this shitty—especially in the 21st Century. LaTeX is to GCC as _______ is to clang—we desperately need to find that blank.
 
-## Go Nuclear
+### Go Nuclear
 
 Nuke everything; this helps sometimes. Throw it in a makefile.
 
     $ rm -f *.aux *.bbl *.blg *.bcf   # fuck you LaTeX and your shitty cache bullshit
 
-## Biber
+### Biber
 
 Sometimes you need:
 
@@ -14,7 +20,7 @@ Sometimes you need:
 
 see [this post](http://tex.stackexchange.com/questions/140814/biblatex-biber-fails-with-a-strange-error-about-missing-recode-data-xml-file)
 
-## Tufte-LaTeX Issues
+### Tufte-LaTeX Issues
 
 Add the following to fix the bug `\MakeTextLowercase has an extra }.`:
 
