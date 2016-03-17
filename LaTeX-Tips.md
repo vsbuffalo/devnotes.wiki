@@ -2,6 +2,8 @@
 
  - `tse` toggle starred environment.
 
+ - `tsd` toggle `(` and `\left`.
+
 ## Frustrations
 
 Below is a catalog of frustrations I've encountered with LaTeX. I hope this helps poor souls navigate the utter disaster that is LaTeX. Good-looking technical documentation shouldn't rely on software this shitty—especially in the 21st Century. LaTeX is to GCC as _______ is to clang—we desperately need to find that blank.
