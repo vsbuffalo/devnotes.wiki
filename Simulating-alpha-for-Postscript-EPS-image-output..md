@@ -4,7 +4,7 @@ Postscript/EPS images don't support transparency (e.g. alpha) values. One hack a
 
 ```R
 simulateAlpha <- Vectorize(function(col, alpha, bg='#FFFFFF') {
-  cols <- rev(colorRampPalette(c(col, bg))(100))
+  cols <- colorRampPalette(c(bg, col))(100)
   cols[floor(alpha*100)]
 }, 'col')
 
