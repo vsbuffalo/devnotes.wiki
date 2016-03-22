@@ -1,10 +1,10 @@
 
-Postscript/EPS images don't support transparency (e.g. alpha) values. One hack around this that approximates (I have yet to work out the actual mapping using color theory) alpha is to use `colorRampPalette()`:
+Postscript/EPS images don't support transparency (e.g. alpha) values. One hack around this that approximates (I have yet to work out the actual mapping using color theory) alpha is to use `colorRampPalette()`. This assumes your background is white, but this can be changed.
 
 
 ```R
-simulateAlpha <- Vectorize(function(col, alpha) {
-  cols <- rev(colorRampPalette(c(col, '#FFFFFF'))(100))
+simulateAlpha <- Vectorize(function(col, alpha, bg='#FFFFFF') {
+  cols <- rev(colorRampPalette(c(col, bg))(100))
   cols[floor(alpha*100)]
 }, 'col')
 
