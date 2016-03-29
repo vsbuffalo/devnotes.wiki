@@ -1,3 +1,19 @@
+## BasicTex
+
+I'm trying [BasicTeX](https://tug.org/mactex/morepackages.html) so I have to download all [47 terabytes](https://twitter.com/vsbuffalo/status/713523512774758400) of shitty MacTex. However, while it downloads quickly, any pain and suffering is merely delayed as vital packages need to be installed through the utter abomination (it requires `sudo` FFS!) that is `tlmgr` (oh, and you probably need to call `texhash` after run of `tlmgr`). Here are packages I needed to get a recent PDF to build:
+
+    $ brew install ghostscript # or else your images won't show up at all, with no 
+                               # warning or anything (or maybe there was a warning in the 50,000 pages
+                               # of text that scrolled by your screen in two milliseconds)
+    $ sudo tlmgr collection-fontsrecommended
+    $ tlmgr install bbm
+    $ tlmgr install bbm-macros
+    $ sudo tlmgr install latexmk
+    $ sudo tlmgr install preprint  # for fullpage
+    $ sudo tlmgr install biblatex
+    $ sudo tlmgr install units     # for nicefrac
+    $ sudo tlmgr install wasysym   # for gender symbols
+
 ## VimTeX Tips
 
  - `tse` toggle starred environment.
