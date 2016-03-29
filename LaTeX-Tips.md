@@ -17,6 +17,8 @@ I'm trying [BasicTeX](https://tug.org/mactex/morepackages.html) so I have to dow
 
 ## VimTeX Tips
 
+[VimTeX](https://github.com/lervag/vimtex) makes is such good software it makes LaTeX someone less crappy. Here are some useful keys:
+
  - `tse` toggle starred environment.
 
  - `tsd` toggle `(` and `\left`.
