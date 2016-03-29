@@ -11,6 +11,7 @@ I'm trying [BasicTeX](https://tug.org/mactex/morepackages.html) so I have to dow
     $ sudo tlmgr install latexmk
     $ sudo tlmgr install preprint  # for fullpage
     $ sudo tlmgr install biblatex
+    $ sudo tlmgr install biber
     $ sudo tlmgr install units     # for nicefrac
     $ sudo tlmgr install wasysym   # for gender symbols
 
