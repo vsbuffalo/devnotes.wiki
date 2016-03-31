@@ -37,3 +37,5 @@ The following code highlights our two colors in Vim:
 
     command! GC call FindLaTeXComments()
     nnoremap <leader>gc :GC<cr>
+
+![](http://imgur.com/JhpwISQ)
