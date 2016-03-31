@@ -18,3 +18,22 @@ Vimtex likes folding -- you can open folds with `zo` and close them with `zc`. Y
 **Quickly changing environments**: `cse` for *c*hange *s*urronding *e*nvironment.
 
 **Commands** are run through the *local leader*, which is by default `\`. For example, `\lt` opens the table of contents.
+
+## Highlight LaTeX inline comments
+
+My advisor uses a notation like `\vb{comment}` to LaTeX files. This is defined as:
+
+    \newcommand{\vb}[1]{{\it \color{blue} #1}}
+
+The following code highlights our two colors in Vim:
+
+    " |- LaTeX comment hacks
+    function! FindLaTeXComments()
+      highlight CommentGC ctermfg=red
+      highlight CommentVB ctermfg=blue
+      call matchadd('CommentGC', '\\gc{\_[^}]*}')
+      call matchadd('CommentVB', '\\vb{\_[^}]*}')
+    endfunction
+
+    command! GC call FindLaTeXComments()
+    nnoremap <leader>gc :GC<cr>
