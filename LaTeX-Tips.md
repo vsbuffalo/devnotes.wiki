@@ -57,3 +57,10 @@ For some reason, `todonotes` broke everything. Purging the cache didn't do anyth
 
 
 Summary: LaTeX is trash software that we shouldn't have to put up with, but by some great misfortunate events, it's the best way to create technical documents.
+
+## BibTeX Issues
+
+Lots of mysterious errors can be (after a ridiculous amount of work and good luck) traced to issues in `.bib` files. Issues in bib files are best confirmed by commenting out the `\bibliography{}` line and regenerating. Here are some common causes:
+
+ - UTF-8 isn't supported with bibtex (use biber/biblatex, but journals don't always like this)
+ - Make sure there's no LaTeX in the bibtex file
