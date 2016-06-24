@@ -63,4 +63,9 @@ Summary: LaTeX is trash software that we shouldn't have to put up with, but by s
 Lots of mysterious errors can be (after a ridiculous amount of work and good luck) traced to issues in `.bib` files. Issues in bib files are best confirmed by commenting out the `\bibliography{}` line and regenerating. Here are some common causes:
 
  - UTF-8 isn't supported with bibtex (use biber/biblatex, but journals don't always like this)
- - Make sure there's no LaTeX in the bibtex file
+
+
+## Weird causes of errors
+
+I've noticed that sometimes corrupt EPS images can interfere in builds (giving mysterious errors that change each time, looking like bibtex errors). Regenerate images and try again.
+
