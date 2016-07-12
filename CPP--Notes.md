@@ -129,3 +129,8 @@ Stroustrup's talk on [C++11 Style](http://www.youtube.com/watch?v=0iWb_qi2-uI).
 ## Compile time type information
 
 Get max of a type `T` in a template with `std::numeric_limits<T>::max();` (see [http://www.cplusplus.com/reference/limits/numeric_limits/](numeric limits)). See also `type_traits` — compile time type checking.
+
+## Auto-incrementing class members
+
+Possible with `static` members and list initilization, e.g. `id(static_next_id++)`. But, to solve linking issues:
+http://stackoverflow.com/questions/17857882/how-i-can-auto-increment-each-class-objects
