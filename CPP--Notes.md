@@ -134,3 +134,7 @@ Get max of a type `T` in a template with `std::numeric_limits<T>::max();` (see [
 
 Possible with `static` members and list initilization, e.g. `id(static_next_id++)`. But, to solve linking issues:
 http://stackoverflow.com/questions/17857882/how-i-can-auto-increment-each-class-objects
+
+## Compile Error: unknown type name 'TemporalSampler'
+
+Header file inclusion cycle screw ups, mosty likely. See: http://stackoverflow.com/questions/18903300/c-unknown-type-name-my-structure
