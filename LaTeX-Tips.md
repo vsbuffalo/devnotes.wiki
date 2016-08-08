@@ -1,3 +1,12 @@
+## Golden Rule of Debugging:
+
+1. If there are two instances of latexmk running, kill all but one (remember, Vim has these running too).
+2. Run make nuke, make clean, make clean2 (yes, I need to merge these). Make sure that biber's clean didn't kill nuke too (fix this)
+3. rerun latemk
+4. Comment out .bib and repeat 1-3
+5. Repeat, doing bisectional search of commenting out each document
+6. If you haven't found the bug yet, go outside and drink a beer. then make a new directory, move one file at a time over, and start at 1. again.
+
 ## BasicTex
 
 I'm trying [BasicTeX](https://tug.org/mactex/morepackages.html) so I have to download all [47 terabytes](https://twitter.com/vsbuffalo/status/713523512774758400) of shitty MacTex. However, while it downloads quickly, any pain and suffering is merely delayed as vital packages need to be installed through the utter abomination (it requires `sudo` FFS!) that is `tlmgr` (oh, and you probably need to call `texhash` after run of `tlmgr`). Here are packages I needed to get a recent PDF to build:
@@ -68,4 +77,18 @@ Lots of mysterious errors can be (after a ridiculous amount of work and good luc
 ## Weird causes of errors
 
 I've noticed that sometimes corrupt EPS images can interfere in builds (giving mysterious errors that change each time, looking like bibtex errors). Regenerate images and try again.
+
+
+## Random Error messages like "Undefined control sequence", "File ended while scanning use of", and "! Extra }, or forgotten \endgroup" on different re-runs
+
+This is almost certainly due to a `.bib` error, typically as there are special LaTeX escapes in the file (e.g. as output by the program Papers. For example, I once had some entries like:
+
+    journal = {Trends in Ecology {\&} Evolution},
+
+and others like:
+
+    journal = {Trends in Ecology \{\&\} Evolution},
+
+this lead to these different errors, seemingly at random (a giant headache to debug).
+
 
