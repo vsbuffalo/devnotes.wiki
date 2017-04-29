@@ -1,3 +1,5 @@
+
+
 ## Notes on Pre-Allocation of STL Vectors
 
 From http://lemire.me/blog/archives/2012/06/20/do-not-waste-time-with-stl-vectors/ One STL option is:
@@ -87,6 +89,8 @@ Passing locals by reference is just bad (as it is in C). This is stupid:
 This is discussed in [this StackOverflow thread](http://stackoverflow.com/questions/10643563/how-to-return-smart-pointers-shared-ptr-by-reference-or-by-value).
 
 Usually people fall in the pitfall of thinking if I save extra copying calls when I pass an argument in a function by reference, won't I get some efficiency gains by returning references? Scott Meyers talks about this in Item 21. There's also a terrific article on this topic on C++Next [Want Speed? Pass by Value](http://cpp-next.com/archive/2009/08/want-speed-pass-by-value/).
+
+Why is it safe to pass by value? [Copy elision](https://en.wikipedia.org/wiki/Copy_elision)
 
 ## Pimpl Idiom
 
