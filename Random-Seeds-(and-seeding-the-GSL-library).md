@@ -1,6 +1,6 @@
 ## Creating random seeds without replacement for simulations
 
-I use this to pass seeds to GNU parallel for parallel simulations (thanks Kevin Thornton for some tips with `sample.int()`).
+I use this to pass seeds to GNU parallel for parallel simulations (thanks Kevin Thornton for some tips with `sample.int()`). Here is the command for OS X:
 
     seeds() {
         Rscript -e "options(warn=2); args <- commandArgs(TRUE); set.seed(as.integer(args[1])); cat(paste(sample.int(.Machine\$integer.max, args[2], replace=FALSE), collapse='\\\\n')); cat('\\\\n')" $1 $2
