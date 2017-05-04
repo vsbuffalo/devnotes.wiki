@@ -1,3 +1,14 @@
+# Random Seed 
+
+    seeds() {
+        Rscript -e "options(warn=2); args <- commandArgs(TRUE); set.seed(as.integer(args[1])); cat(paste(sample.int(.Machine\$integer.max, args[2], replace=FALSE), collapse='\\\\n')); cat('\\\\n')" $1 $2
+    }
+
+Usage: `seeds seed howmany` where `seed` is the seed to provide to R and `howmany` is how many seeds to create. No duplicate seeds will be used (`replace=FALSE`). These can then be passed to GNU parallel.
+
+
+# GSL Seeds
+
 The GSL has a terrific interface for generating psuedo-random numbers (and it's [faster](https://github.com/molpopgen/devnotes/wiki/Random-number-generation-benchmarks) than C++'s `random` library). 
 
 ## Approaches
