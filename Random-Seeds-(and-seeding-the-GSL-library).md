@@ -6,6 +6,12 @@ I use this to pass seeds to GNU parallel for parallel simulations (thanks Kevin 
         Rscript -e "options(warn=2); args <- commandArgs(TRUE); set.seed(as.integer(args[1])); cat(paste(sample.int(.Machine\$integer.max, args[2], replace=FALSE), collapse='\\\\n')); cat('\\\\n')" $1 $2
     }
 
+for Linux, we don't need quite as many escapes (yay!):
+
+    seeds() {
+        Rscript -e "options(warn=2); args <- commandArgs(TRUE); set.seed(as.integer(args[1])); cat(paste(sample.int(.Machine\$integer.max, args[2], replace=FALSE), collapse='\\n')); cat('\\n')" $1 $2
+    }
+
 Usage: `seeds seed howmany` where `seed` is the seed to provide to R and `howmany` is how many seeds to create. No duplicate seeds will be used (`replace=FALSE`).
 
 
