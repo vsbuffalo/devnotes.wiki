@@ -1,3 +1,7 @@
+**Note: these notes are deprecated, as the iPython notebook → Jupyter notebook**
+
+See the Jupyter [devwiki page](https://github.com/vsbuffalo/devnotes/wiki/Jupyter-Notebooks).
+
 First, many important hacks have been incorporated in my ipython default profile configuration, available in my [dotfiles repository](https://github.com/vsbuffalo/dotfiles/tree/master/ipython-profile-default).
 
 ## Get a qtconsole from iPython notebook
