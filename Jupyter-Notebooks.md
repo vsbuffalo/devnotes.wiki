@@ -3,12 +3,17 @@
 
 Sypya's `sympy.latex(sympy.Matrix(ary))` function will take a numpy array `ary` and convert it to LaTeX. You can use:
 
-    from sympy import init_printing
-    init_printing()
+
+```python
+from sympy import init_printing
+init_printing()
+```
 
 to turn on automatic printing in a notebook.
 
 If you don't want to turn on autoprinting globally, you can use:
 
-    from IPython.display import display, Latex
-    Latex(display(sympy.latex(sympy.Matrix(ary))))
+```python
+from IPython.display import display, Latex
+Latex(display(sympy.latex(sympy.Matrix(ary))))
+```
