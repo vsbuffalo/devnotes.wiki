@@ -77,7 +77,42 @@ Now, we can export the environment to a file:
 conda env export -n rpy-base
 ```
 
-which we can redirect to `> environment.yml`.
+which we can redirect to `> rpy-base.yml`.
 
 
 ### Loading a Conda environment
+
+This clones a new repo:
+```
+conda env create -n rpy-base2 -f rpy-base.yml
+```
+
+which we see with:
+```
+$ conda env list
+# conda environments:
+#
+default-fwdpy11          /Users/vinceb/anaconda/envs/default-fwdpy11
+rpy-base              *  /Users/vinceb/anaconda/envs/rpy-base
+rpy-base2                /Users/vinceb/anaconda/envs/rpy-base2
+root                     /Users/vinceb/anaconda
+```
+
+which we can now use `source activate rpy-base2` to use.
+
+### Removing an environment
+
+```
+conda env remove rpy-base2
+```
+
+Now it's gone:
+
+```
+conda env list
+# conda environments:
+#
+default-fwdpy11          /Users/vinceb/anaconda/envs/default-fwdpy11
+rpy-base              *  /Users/vinceb/anaconda/envs/rpy-base
+root                     /Users/vinceb/anaconda
+```
