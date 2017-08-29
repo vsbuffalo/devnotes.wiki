@@ -1,6 +1,8 @@
-I've been [wary of Anaconda](https://twitter.com/vsbuffalo/status/901856178824548352) but recently have employed it to manage an environment shared between my OS X development machine and [bonjovi](https://www.youtube.com/watch?v=dQw4w9WgXcQ), our Coop Lab server. Overall, I think it's good technology as it greatly helps in minimizing time spent on installing software — which gets annoying as a scientist.  
+I've been [wary of Anaconda](https://twitter.com/vsbuffalo/status/901856178824548352) but recently have employed it to manage an environment shared between my OS X development machine and [bonjovi](https://www.youtube.com/watch?v=dQw4w9WgXcQ), our Coop Lab server. Overall, I think it's good technology as it greatly helps in minimizing time spent on installing software — which gets annoying as a scientist. Below are some of my notes on how to build up a project's environment up. 
 
 ## Tips
+
+Here are some general things to keep in mind -- these are things I learned the hard way.
 
 1. Don't install Anaconda on OS X for all users -- permissions will be wacky and cause issues.
 
@@ -8,24 +10,30 @@ I've been [wary of Anaconda](https://twitter.com/vsbuffalo/status/90185617882454
 
 ## Channels
 
-Channels are like Homebrew's kegs:
+Channels are like Homebrew's kegs. You can add a new channel with:
 
 ```bash
 conda config --add channels r
 conda config --add channels bioconda
+conda config --add channels conda-forge
 ```
+
+These are the essential channels as far as I know.
 
 ## Building an environment interactively
 
+Each project needs its own environment (or a general environment, e.g. one for all projects requiring scipy, iPython, numpy, and R). Below I quick cover how I build up an environment.
+
 ### Create a new environment
 
-Create a new environment, with python and R:
+First, let's create an example new environment, with only Python 3 and R:
 
 ```bash
 conda create -n rpy-base python=3.6.2 r=3.4.1
 ```
 
 Now, we see this new environment:
+
 ```bash
 conda env list
 # conda environments:
@@ -35,7 +43,7 @@ rpy-base                 /Users/vinceb/anaconda/envs/rpy-base
 root                  *  /Users/vinceb/anaconda
 ```
 
-The store indicates we're currently using the root environment, with your default `$PATH`.
+The asterisk indicates we're currently using the root environment. This means all programs executed will use your default `$PATH` that looks in the usual places (.e.g `/usr/local/bin`).
 
 Now, we switch to our new environment:
 
@@ -48,15 +56,14 @@ Note the `$PATH` now:
 
 ```bash
 echo $PATH
-/Users/vinceb/anaconda/envs/rpy-base/bin:/usr/local/bin:/usr/local/sbin:/usr/bin:/bin:/usr/sbin:/sbin:/opt/X11/bin:/Library/TeX/texbin:/usr/bin:/bin:/usr/local/sbin:/usr/sbin:/sbin:/usr/local/bin:/opt/X13/bin:/usr/local/texlive/2016basic/bin/x86_64-darwin/:/usr/texbin:/Users/vinceb/anaconda/bin/
+/Users/vinceb/anaconda/envs/rpy-base/bin:/usr/local/bin [...]
 (rpy-base)
 ```
-
-Our anaconda environment is now first in our search `$PATH`.
+Our anaconda environment is now first in our search `$PATH`. 
 
 ### Adding Packages
 
-To add new packages, we do:
+To add new packages to a specific environment (e.g. not the root environment), we use:
 
 ```bash
 conda install install -n rpy-base r-tidyverse
@@ -74,13 +81,13 @@ r-tidyverse               1.1.1                  r3.4.1_0    r
 
 ### Saving the Conda environment
 
-Now, we can export the environment to a file. **However, this is not recommended for maintaining project environments**. The reason is that the command below returns all dependencies, some of which may be OS X-specific and not portable to Linux servers. A better approach is to maintain a **minimal** list of packages used by your project, and let Conda find the appropriate dependencies. Then, the following can be used to make a manifest of the versions per system (for reproducibility):
+Now, we can export the environment to a [YAML](https://en.wikipedia.org/wiki/YAML) file which can be used to mirror the environment elsewhere. **However, this is not recommended for maintaining project environments**. The reason is that `conda env export` returns all packages *and their dependencies* installed, some of which may be OS X-specific and not portable to Linux servers. A better approach is to maintain a **minimal** list of packages used by your project, and let Conda find the appropriate dependencies on whatever machine it's being run on. Then, the following can be used to make a manifest of the versions per system (for reproducibility, not for mirroring an environment):
 
 ```bash
 conda env export -n rpy-base > project_depends.yml
 ```
 
-Ideally, then **hand edit** `project_depends.yml` to the minimal dependencies. We'll call this `rpy-base.yml` — here is a minimal version example:
+Ideally, then **hand edit** `project_depends.yml` to include only the minimal dependencies. We'll call this `rpy-base.yml` — here is a minimal version example:
 
 ```bash
 name: rpy-base
@@ -117,13 +124,13 @@ which we can now use `source activate rpy-base2` to use.
 
 ### Removing an environment
 
-Here's how to delete an environment:
+Here's how to delete an environment, such as the cloned environment `rpy-base2` we just created.
 
 ```bash
 conda env remove rpy-base2
 ```
 
-Now it's gone:
+and now it's gone:
 
 ```bash
 conda env list
@@ -135,6 +142,8 @@ root                     /Users/vinceb/anaconda
 ```
 
 ### Python notebook hacks
+
+Here's an simple example script I use to start a Jupyter notebook kernel run on a server that can be worked with  locally through [SSH forwarding](https://coderwall.com/p/ohk6cg/remote-access-to-ipython-notebooks-via-ssh).
 
 ```bash
 #!/bin/bash
