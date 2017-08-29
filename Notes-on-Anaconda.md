@@ -1,12 +1,32 @@
-I've been [wary of Anaconda](https://twitter.com/vsbuffalo/status/901856178824548352) but recently have employed it to manage an environment shared between my OS X development machine and [bonjovi](https://www.youtube.com/watch?v=dQw4w9WgXcQ), our Coop Lab server. Overall, I think it's good technology as it greatly helps in minimizing time spent on installing software — which gets annoying as a scientist. Below are some of my notes on how to build up a project's environment up. 
+
+I've been [wary of
+Anaconda](https://twitter.com/vsbuffalo/status/901856178824548352) but recently
+have employed it to manage an environment shared between my OS X development
+machine and [bonjovi](https://www.youtube.com/watch?v=dQw4w9WgXcQ), our Coop
+Lab server. Overall, I think it's good technology as it greatly helps in
+minimizing time spent on installing software — which gets annoying as a
+scientist. Below are some of my notes on how to build up a project's
+environment up from scratch. 
 
 ## Tips
 
-Here are some general things to keep in mind -- these are things I learned the hard way.
+Here are some general things to keep in mind -- these are things I learned the
+hard way.
 
-1. Don't install Anaconda on OS X for all users -- permissions will be wacky and cause issues.
+1. Don't install Anaconda on OS X for all users -- permissions will be wacky
+   and cause issues.
 
-2. Don't use `conda env export -n your-env` to create `environment.yml` files for creating environments for a project across different operating systems. Conda may install OS-specific dependencies, which hinders portability. Instead hand craft an **minimal environment YAML** file with only top-level project dependencies. Use `conda env export -n your-env > project_depends.yml` for saving the versions of all dependencies for reproducibility reasons, but it's not recommended to reconstruct your environment on a different machine (thanks [Joshua Shapiro](https://twitter.com/jashapiro/status/902259307248582656) and [Jaime Ashander](https://twitter.com/jaimedash/status/902260033127190529) for this advice).
+2. Don't use `conda env export -n your-env` to create `environment.yml` files
+   for creating environments for a project across different operating systems.
+     Conda may install OS-specific dependencies, which hinders portability.
+     Instead hand craft an **minimal environment YAML** file with only
+     top-level project dependencies. Use `conda env export -n your-env >
+     project_depends.yml` for saving the versions of all dependencies for
+     reproducibility reasons, but it's not recommended to reconstruct your
+     environment on a different machine (thanks [Joshua
+     Shapiro](https://twitter.com/jashapiro/status/902259307248582656) and
+     [Jaime Ashander](https://twitter.com/jaimedash/status/902260033127190529)
+     for this advice).
 
 ## Channels
 
@@ -22,7 +42,9 @@ These are the essential channels as far as I know.
 
 ## Building an environment interactively
 
-Each project needs its own environment (or a general environment, e.g. one for all projects requiring scipy, iPython, numpy, and R). Below I quick cover how I build up an environment.
+Each project needs its own environment (or a general environment, e.g. one for
+all projects requiring scipy, iPython, numpy, and R). Below I quick cover how I
+build up an environment.
 
 ### Create a new environment
 
@@ -43,7 +65,9 @@ rpy-base                 /Users/vinceb/anaconda/envs/rpy-base
 root                  *  /Users/vinceb/anaconda
 ```
 
-The asterisk indicates we're currently using the root environment. This means all programs executed will use your default `$PATH` that looks in the usual places (.e.g `/usr/local/bin`).
+The asterisk indicates we're currently using the root environment. This means
+all programs executed will use your default `$PATH` that looks in the usual
+places (.e.g `/usr/local/bin`).
 
 Now, we switch to our new environment:
 
@@ -69,7 +93,8 @@ To add new packages to a specific environment (e.g. not the root environment), w
 conda install install -n rpy-base r-tidyverse
 ```
 
-This will ask you to proceed. After installation is complete, we see this R package (and its dependencies) are now in the environment:
+This will ask you to proceed. After installation is complete, we see this R
+package (and its dependencies) are now in the environment:
 
 ```bash
 conda list
@@ -81,7 +106,16 @@ r-tidyverse               1.1.1                  r3.4.1_0    r
 
 ### Saving the Conda environment
 
-Now, we can export the environment to a [YAML](https://en.wikipedia.org/wiki/YAML) file which can be used to mirror the environment elsewhere. **However, this is not recommended for maintaining project environments**. The reason is that `conda env export` returns all packages *and their dependencies* installed, some of which may be OS X-specific and not portable to Linux servers. A better approach is to maintain a **minimal** list of packages used by your project, and let Conda find the appropriate dependencies on whatever machine it's being run on. Then, the following can be used to make a manifest of the versions per system (for reproducibility, not for mirroring an environment):
+Now, we can export the environment to a
+[YAML](https://en.wikipedia.org/wiki/YAML) file which can be used to mirror the
+environment elsewhere. **However, this is not recommended for maintaining
+project environments**. The reason is that `conda env export` returns all
+packages *and their dependencies* installed, some of which may be OS X-specific
+and not portable to Linux servers. A better approach is to maintain a
+**minimal** list of packages used by your project, and let Conda find the
+appropriate dependencies on whatever machine it's being run on. Then, the
+following can be used to make a manifest of the versions per system (for
+reproducibility, not for mirroring an environment):
 
 ```bash
 conda env export -n rpy-base > project_depends.yml
@@ -143,7 +177,9 @@ root                     /Users/vinceb/anaconda
 
 ### Python notebook hacks
 
-Here's an simple example script I use to start a Jupyter notebook kernel run on a server that can be worked with  locally through [SSH forwarding](https://coderwall.com/p/ohk6cg/remote-access-to-ipython-notebooks-via-ssh).
+Here's an simple example script I use to start a Jupyter notebook kernel on a
+server that can be accessed locally through [SSH
+forwarding](https://coderwall.com/p/ohk6cg/remote-access-to-ipython-notebooks-via-ssh).
 
 ```bash
 #!/bin/bash
