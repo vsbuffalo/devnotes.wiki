@@ -69,7 +69,7 @@ conda list
 r-tidyverse               1.1.1                  r3.4.1_0    r
 ```
 
-### Saving the Conda environment:
+### Saving the Conda environment
 
 Now, we can export the environment to a file. **However, this is not recommended for maintaining project environments**. The reason is that the command below returns all dependencies, some of which may be OS X-specific and not portable to Linux servers. A better approach is to maintain a **minimal** list of packages used by your project, and let Conda find the appropriate dependencies. Then, the following can be used to make a manifest of the versions per system (for reproducibility):
 
