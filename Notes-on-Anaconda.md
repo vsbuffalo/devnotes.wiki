@@ -1,3 +1,4 @@
+I've been [wary of Anaconda](https://twitter.com/vsbuffalo/status/901856178824548352) but recently have employed it to manage an environment shared between my OS X development machine and [bonjovi](https://www.youtube.com/watch?v=dQw4w9WgXcQ), our Coop Lab server. Overall, I think it's good technology as it greatly helps in minimizing time spent on installing software — which gets annoying as a scientist.  
 
 ## Tips
 
