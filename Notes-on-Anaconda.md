@@ -1,14 +1,13 @@
-
 I've been [wary of
-Anaconda](https://twitter.com/vsbuffalo/status/901856178824548352) but recently
-have employed it to manage an environment shared between my OS X development
+Anaconda](https://twitter.com/vsbuffalo/status/901856178824548352) but recently I've
+employed it to manage an environment shared between my OS X development
 machine and [bonjovi](https://www.youtube.com/watch?v=dQw4w9WgXcQ), our Coop
 Lab server. Overall, I think it's good technology as it greatly helps in
 minimizing time spent on installing software — which gets annoying as a
 scientist. Below are some of my notes on how to build up a project's
 environment up from scratch. 
 
-## Tips
+## General Tips
 
 Here are some general things to keep in mind -- these are things I learned the
 hard way.
@@ -19,11 +18,11 @@ hard way.
 2. Don't use `conda env export -n your-env` to create `environment.yml` files
    for creating environments for a project across different operating systems.
      Conda may install OS-specific dependencies, which hinders portability.
-     Instead hand craft an **minimal environment YAML** file with only
-     top-level project dependencies. Use `conda env export -n your-env >
-     project_depends.yml` for saving the versions of all dependencies for
-     reproducibility reasons, but it's not recommended to reconstruct your
-     environment on a different machine (thanks [Joshua
+     Instead handcraft a **minimal environment YAML** file with only top-level
+     project dependencies (more on this below). Then, only use `conda env
+     export -n your-env > project_depends.yml` for saving the versions of all
+     dependencies for reproducibility reasons, *not* to 
+     reconstruct your environment on a different machine (thanks [Joshua
      Shapiro](https://twitter.com/jashapiro/status/902259307248582656) and
      [Jaime Ashander](https://twitter.com/jaimedash/status/902260033127190529)
      for this advice).
@@ -33,9 +32,9 @@ hard way.
 Channels are like Homebrew's kegs. You can add a new channel with:
 
 ```bash
-conda config --add channels r
-conda config --add channels bioconda
-conda config --add channels conda-forge
+$ conda config --add channels r
+$ conda config --add channels bioconda
+$ conda config --add channels conda-forge
 ```
 
 These are the essential channels as far as I know.
@@ -51,13 +50,13 @@ build up an environment.
 First, let's create an example new environment, with only Python 3 and R:
 
 ```bash
-conda create -n rpy-base python=3.6.2 r=3.4.1
+$ conda create -n rpy-base python=3.6.2 r=3.4.1
 ```
 
 Now, we see this new environment:
 
 ```bash
-conda env list
+$ conda env list
 # conda environments:
 #
 default-fwdpy11          /Users/vinceb/anaconda/envs/default-fwdpy11
@@ -72,14 +71,14 @@ places (.e.g `/usr/local/bin`).
 Now, we switch to our new environment:
 
 ```bash
-source activate rpy-base
+$ source activate rpy-base
 (rpy-base)
 ```
 
 Note the `$PATH` now:
 
 ```bash
-echo $PATH
+$ echo $PATH
 /Users/vinceb/anaconda/envs/rpy-base/bin:/usr/local/bin [...]
 (rpy-base)
 ```
@@ -90,14 +89,14 @@ Our anaconda environment is now first in our search `$PATH`.
 To add new packages to a specific environment (e.g. not the root environment), we use:
 
 ```bash
-conda install install -n rpy-base r-tidyverse
+$ conda install install -n rpy-base r-tidyverse
 ```
 
 This will ask you to proceed. After installation is complete, we see this R
 package (and its dependencies) are now in the environment:
 
 ```bash
-conda list
+$ conda list
 # packages in environment at /Users/vinceb/anaconda/envs/rpy-base:
 #
 [...]
@@ -118,12 +117,12 @@ following can be used to make a manifest of the versions per system (for
 reproducibility, not for mirroring an environment):
 
 ```bash
-conda env export -n rpy-base > project_depends.yml
+$ conda env export -n rpy-base > project_depends.yml
 ```
 
 Ideally, then **hand edit** `project_depends.yml` to include only the minimal dependencies. We'll call this `rpy-base.yml` — here is a minimal version example:
 
-```bash
+```
 name: rpy-base
 channels:
 - conda-forge
@@ -140,7 +139,7 @@ dependencies:
 
 This clones a new repo:
 ```bash
-conda env create -n rpy-base2 -f rpy-base.yml
+$ conda env create -n rpy-base2 -f rpy-base.yml
 ```
 
 which we see with:
@@ -161,13 +160,13 @@ which we can now use `source activate rpy-base2` to use.
 Here's how to delete an environment, such as the cloned environment `rpy-base2` we just created.
 
 ```bash
-conda env remove rpy-base2
+$ conda env remove rpy-base2
 ```
 
 and now it's gone:
 
 ```bash
-conda env list
+$ conda env list
 # conda environments:
 #
 default-fwdpy11          /Users/vinceb/anaconda/envs/default-fwdpy11
