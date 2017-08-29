@@ -3,6 +3,8 @@
 
 1. Don't install Anaconda on OS X for all users -- permissions will be wacky and cause issues.
 
+2. Don't use `conda env export -n your-env` to create `environment.yml` files for creating environments for a project across different operating systems. Conda may install OS-specific dependencies, which hinders portability. Instead hand craft an **minimal environment YAML** file with only top-level project dependencies. Use `conda env export -n your-env > project_depends.yml` for saving the versions of all dependencies for reproducibility reasons, but it's not recommended to reconstruct your environment on a different machine (thanks [Joshua Shapiro](https://twitter.com/jashapiro/status/902259307248582656) and [Jaime Ashander](https://twitter.com/jaimedash/status/902260033127190529) for this advice).
+
 ## Channels
 
 Channels are like Homebrew's kegs:
