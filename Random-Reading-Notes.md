@@ -1,4 +1,17 @@
 
+## The Dialectal Biologist 
+
+Maynard-Smith's review [Molecules are not enough](https://www.lrb.co.uk/v08/n02/john-maynardsmith/molecules-are-not-enough) (subscription required; I own the book collection of essays) is quite good. I think I enjoyed these two parts the most.
+
+1. Mayr on Maynard-Smith asking if Goldschmidt is a Marxist:
+
+> Only illiterate Anglo-Saxons have to get their dialectics from Marx and Engles: he and Goldschmidt had been raised on a diet of Hegel.
+
+2. *Isadore Nabi on the Tendencies of Motion* (link)[http://danny.oz.au/danny/quotes/isidore_nabi.html].
+
+
+        
+
 ## Darwinism
 
  - Great account of Darwin's writing style in *[Rewriting Nature](http://www.newyorker.com/magazine/2006/10/23/rewriting-nature)*, e.g. 
