@@ -5,7 +5,7 @@ Maynard-Smith's review [Molecules are not enough](https://www.lrb.co.uk/v08/n02/
 
 1. Mayr on Maynard-Smith asking if Goldschmidt is a Marxist:
 
-> Only illiterate Anglo-Saxons have to get their dialectics from Marx and Engles: he and Goldschmidt had been raised on a diet of Hegel.
+> Only illiterate Anglo-Saxons have to get their dialectics from Marx and Engels: he and Goldschmidt had been raised on a diet of Hegel.
 
 2. *Isadore Nabi on the Tendencies of Motion* (link)[http://danny.oz.au/danny/quotes/isidore_nabi.html].
 
