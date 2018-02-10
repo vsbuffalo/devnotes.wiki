@@ -7,7 +7,7 @@ Maynard-Smith's review [Molecules are not enough](https://www.lrb.co.uk/v08/n02/
 
 > Only illiterate Anglo-Saxons have to get their dialectics from Marx and Engels: he and Goldschmidt had been raised on a diet of Hegel.
 
-2. *Isadore Nabi on the Tendencies of Motion* (link)[http://danny.oz.au/danny/quotes/isidore_nabi.html].
+2. *Isadore Nabi on the Tendencies of Motion*, which Maynard-Smith called "the only genuinely funny scientific article known to me" (link)[http://danny.oz.au/danny/quotes/isidore_nabi.html].
 
 
         
