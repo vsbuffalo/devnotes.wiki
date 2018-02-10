@@ -1,13 +1,16 @@
 
 ## The Dialectal Biologist 
 
-Maynard-Smith's review [Molecules are not enough](https://www.lrb.co.uk/v08/n02/john-maynardsmith/molecules-are-not-enough) (subscription required; I own the book collection of essays) is quite good. I think I enjoyed these two parts the most.
+Maynard-Smith's review [Molecules are not enough](https://www.lrb.co.uk/v08/n02/john-maynardsmith/molecules-are-not-enough) (subscription required; I own the book collection of essays) is quite good. I think I enjoyed these three parts the most.
 
 1. Mayr on Maynard-Smith asking if Goldschmidt is a Marxist:
 
 > Only illiterate Anglo-Saxons have to get their dialectics from Marx and Engels: he and Goldschmidt had been raised on a diet of Hegel.
 
 2. *Isadore Nabi on the Tendencies of Motion*, which Maynard-Smith called "the only genuinely funny scientific article known to me" (link)[http://danny.oz.au/danny/quotes/isidore_nabi.html].
+
+3. The very last quote,
+> ... molecular euphora that has led many universities to shift biology to the study of the smallest units, dismissing population, organismic, evolutionary, and ecological studies as a form of 'stamp collecting' and allowing museum collections to be neglected...
 
 
         
