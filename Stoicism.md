@@ -14,12 +14,13 @@ An extreme example of Stoicism in practice is that of James Stockdale, a pilot f
 
 ## Epictetus 
 
-Speaking about not getting angry at slaves:
+Speaking about not getting angry at slaves (Enchiridion, 12.2):
 
 > Starting with things of little value—a bit of spilled oil, a little stolen wine—repeat to yourself: ‘For such a small price, I buy tranquillity.’
 
+From - Enchiridion, 5:
+
 > it is not events that disturb people, it is their judgments concerning them. 
-> - Enchiridion, 5
 
 ## Resources
 
