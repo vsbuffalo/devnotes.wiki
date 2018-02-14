@@ -18,7 +18,7 @@ Speaking about not getting angry at slaves (Enchiridion, 12.2):
 
 > Starting with things of little value—a bit of spilled oil, a little stolen wine—repeat to yourself: ‘For such a small price, I buy tranquillity.’
 
-From - Enchiridion, 5:
+From Enchiridion, 5:
 
 > it is not events that disturb people, it is their judgments concerning them. 
 
