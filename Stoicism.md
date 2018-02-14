@@ -18,6 +18,9 @@ Speaking about not getting angry at slaves:
 
 > Starting with things of little value—a bit of spilled oil, a little stolen wine—repeat to yourself: ‘For such a small price, I buy tranquillity.’
 
+> it is not events that disturb people, it is their judgments concerning them. 
+> - Enchiridion, 5
+
 ## Resources
 
 Massimo Pigliucci on *[What the Stoics did for us](https://newhumanist.org.uk/articles/5258/what-the-stoics-did-for-us)*.
