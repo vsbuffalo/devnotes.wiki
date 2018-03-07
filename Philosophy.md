@@ -8,3 +8,7 @@
 ## Hume
 
 [Alison Gopnik on Hume](https://www.theatlantic.com/magazine/archive/2015/10/how-david-hume-helped-me-solve-my-midlife-crisis/403195/)
+
+## Émile Chartier
+
+[Find the pin.](http://www.the-philosopher.co.uk/2006/09/propos-impertinents-2006.html)
