@@ -11,4 +11,4 @@
 
 ## Émile Chartier
 
-[Find the pin.](http://www.the-philosopher.co.uk/2006/09/propos-impertinents-2006.html)
+[Find the pin](http://www.the-philosopher.co.uk/2006/09/propos-impertinents-2006.html).
