@@ -176,5 +176,170 @@ dev.off()
 If there's a cleaner way, let me know.
 
 
+### Layout() vs par(mfrow)
+
+Recently I've been building a bunch of panel plots (e.g. lattice plots, or "Small multiples" using Tufte's term). Often I develop a sketch with ggplot2's `facet_grid`, but because I'm OCD, I like using base R graphics for final plots.  Perviously I had used `par(mfrow=c(nrows, ncols))` to set up multiple plots, but lately I've realized this is a bad way of doing it. The reason is that most panel plots need components relative to the *total* plot, not the individual sub-plots. Figuring out where these go usually take tedious adjustments into the outer margins of `text()` or `legend()` elements. It should be easier: we should just say center with respect to total plot width, and that's that.
+
+The way I build panel plots now up is like so. Say I want a 3 x 2 panel plot with a legend and y and x labels. I first build the main plotting area:
+
+```r
+> ncol <- 3; nrow <- 2
+> npans <- ncol*nrow
+> lmat <- matrix(1:npans, ncol=ncol, nrow=nrow, byrow=TRUE)
+> lmat
+     [,1] [,2] [,3]
+[1,]    1    2    3
+[2,]    4    5    6
+```
+
+Now, let's look at a plot here (recopying all previous code for self-contained example):
+
+```{r}
+
+ncol <- 3; nrow <- 2
+npans <- ncol*nrow
+lmat <- matrix(1:npans, ncol=ncol, nrow=nrow, byrow=TRUE)
+
+opar <- par(no.readonly=TRUE)
+par(oma=rep(1, 4), mar=rep(2, 4))
+layout(lmat)
+n <- 30 # num random data points
+for (i in 1:npans) {
+  # random data
+  x <- rnorm(n)
+  y <- rnorm(1, 0, 10) * x + rnorm(n, 0, 3)
+  plot(x, y, xlab='', ylab='')
+}
+
+par(opar)
+```
+
+Next, we add a column to the right to make room for a legend. The legend has less width than the panels, so now we specify layout's `widths` and `heights`:
+
+```r
+ncol <- 3; nrow <- 2
+npans <- ncol*nrow
+lmat <- matrix(1:npans, ncol=ncol, nrow=nrow, byrow=TRUE)
+
+# now, add a new plot region for the legend
+lmat <- cbind(lmat, npans + 1)
+
+# we need to adjust the width and heights.
+# the height vector stays same, as we aren't adding new row.
+lw <- rep(1, ncol)
+lh <- rep(1, nrow)
+
+# we added a column, so we need a new width
+lw <- c(lw, 0.4)
+
+opar <- par(no.readonly=TRUE)
+par(oma=rep(1, 4), mar=rep(2, 4))
+layout(lmat, widths=lw, heights=lh)
+n <- 30 # num random data points
+for (i in 1:npans) {
+  # random data
+  x <- rnorm(n)
+  y <- rnorm(1, 0, 10) * x + rnorm(n, 0, 3)
+  plot(x, y, xlab='', ylab='')
+}
+
+plot.new()
+legend('center', legend=c('some', 'stuff'), fill=c('red', 'green'))
+
+par(opar)
+```
+
+Finally, we add a x axis label. This is to be a new row in the layout matrix.
+
+```r
+ncol <- 3; nrow <- 2
+npans <- ncol*nrow
+lmat <- matrix(1:npans, ncol=ncol, nrow=nrow, byrow=TRUE)
+
+# now, add a new plot region for the legend
+lmat <- cbind(lmat, npans + 1)
+
+# we need to adjust the width and heights.
+# the height vector stays same, as we aren't adding new row.
+lw <- rep(1, ncol)
+lh <- rep(1, nrow)
+
+# we added a column, so we need a new width
+lw <- c(lw, 0.4)
+
+# now, add a x-label 
+lmat <- rbind(lmat, npans + 2)
+lh <- c(lh, 0.08)
+
+# now, we want the plot centered within the panels, NOT including the legend.
+# so we create a dummy panel 9 in the last element
+lmat[row(lmat) == 3 & col(lmat) == 4] <- 9
+
+
+opar <- par(no.readonly=TRUE)
+par(oma=rep(2, 4), mar=rep(1, 4))
+layout(lmat, widths=lw, heights=lh)
+n <- 30 # num random data points
+for (i in 1:npans) {
+  # random data
+  x <- rnorm(n)
+  y <- rnorm(1, 0, 10) * x + rnorm(n, 0, 3)
+  plot(x, y, xlab='', ylab='')
+}
+
+par(mar=rep(0, 4))
+plot.new()
+legend('center', legend=c('some', 'stuff'), fill=c('red', 'green'))
+
+plot.new()
+coords <- par('usr')
+text(mean(coords[1:2]), coords[3], 'x axis label', xpd=NA)
+
+plot.new() ## dummy panel
+
+par(opar)
+```
+
+Let's look at that layout matrix:
+
+```r
+> lmat
+     [,1] [,2] [,3] [,4]
+[1,]    1    2    3    7
+[2,]    4    5    6    7
+[3,]    8    8    8    9
+```
+
+Now, use a similar approach for the y axis.
+
+## Prefer `text() to `mtext()`
+
+`mtext()` is convenient, but it's behavior is odd. It doesn't obey `srt` to rotate text, meaning you cannot rotate panel plot labels on the right side to read top to bottom (ridiculous!!). `text()` is better behaved. 
+
+Usually I use `par('usr')` to get the plot coordinates, and create a centered distance off this:
+
+```r
+corners <- par('usr')
+for (i in seq_len(prod(dims))) {
+    corners = par("usr") # get plot coordinates
+
+    # iterating over the ith panel, this is the first set of rows:
+    if (i <= dims[2]) {
+      # plot panel col label, centered (mean of x min/max) and 4% past the max y value
+      text(x=mean(corners[1:2]), y=corners[4]*(1+0.04),
+           latex2exp:::TeX(paste0(col_lab, prettyNum(panel_col))),
+           font=2, cex=1.6, xpd=NA, col=title_col)
+    }
+
+    # and this is the last column:
+    if (i %% dims[2] == 0) {
+      # plot panel row label, centered (mean of y min/max) and at the max y value (this looks right to me)
+      text(x = corners[2], y = mean(corners[3:4]), 
+           latex2exp:::TeX(paste0(row_lab, prettyNum(panel_row))),
+           srt = 270, font=2, cex=1.6, xpd=NA, col=title_col)
+}     
+
+```
+
 
 
