@@ -192,7 +192,14 @@ The way I build panel plots now up is like so. Say I want a 3 x 2 panel plot wit
 [2,]    4    5    6
 ```
 
-Now, let's look at a plot here (recopying all previous code for self-contained example):
+This specifies the positions of each panel, for panels 1, 2, 3, ... 6. Now imagine two elements of a matrix have the same number, e.g.
+
+```
+1 2 3 10
+4 5 6 10
+7 8 9 10
+```
+Here the column of 10s is one whole plot. It's x/y dimensions can be retrieved with `par('usr')`, and then global row center across all other panels can easily be found for a legend. Let's see a real example of adding a legend (recopying all previous code for self-contained example):
 
 ```{r}
 
@@ -213,6 +220,8 @@ for (i in 1:npans) {
 
 par(opar)
 ```
+
+
 
 Next, we add a column to the right to make room for a legend. The legend has less width than the panels, so now we specify layout's `widths` and `heights`:
 
@@ -248,8 +257,11 @@ legend('center', legend=c('some', 'stuff'), fill=c('red', 'green'))
 
 par(opar)
 ```
+Here's the final product:
 
-Finally, we add a x axis label. This is to be a new row in the layout matrix.
+![](https://i.imgur.com/hTpF9TY.png)
+
+Finally, we add a x axis label. This is to be a new row in the layout matrix. But, if we want the width to be only across panels, and *not* include the legend, we create a dummy panel with nothing it:
 
 ```r
 ncol <- 3; nrow <- 2
@@ -299,6 +311,9 @@ plot.new() ## dummy panel
 
 par(opar)
 ```
+
+![](https://i.imgur.com/7qcL6d1.png)
+
 
 Let's look at that layout matrix:
 
