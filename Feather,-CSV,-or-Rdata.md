@@ -8,9 +8,14 @@ You have a large tabular dataset created on a server, and you need to transfer i
 
  - Feather is smaller than CSV, and reads and writes a lot faster. If your pipeline is tabular data, feather is a good approach.
 
-The data file in R is 7,384,600 x 19, ~ 0.9Gb.
+ - Feather and Rdata store the column types. This is a big benefit (and the original reason I tried feather), as  I have a dataset that's 19 columns wide, and `readr`'s `read_csv()` incorrectly guessed the column types. Inputting 19 columns manually would be quite a pain. Feather solves this issue. 
 
-## Data Size
+
+## Benchmarks 
+
+The data file in R is 7,384,600 x 19, ~ 0.9Gb. These are all n=1 benchmarks, because I don't have time to fuss with careful benchmarks. Unlikely the ranking would change, and the speed factors are reasonable estimates. 
+
+### Data Size
 
 ```
 $ ls -lagh data.*
@@ -23,7 +28,7 @@ $ ls -lagh data.*
 
 So, Rdata transfers fast across networks
 
-## Reading Data
+### Reading Data
 
 ```
 > system.time(d <- read_csv('data.csv'))
@@ -39,7 +44,7 @@ user  system elapsed
 
 **Using elapsed time, CSV takes ~20 times longer than Rdata (yikes!), and feather takes ~1.3 times longer.** Another win for Rdata.
 
-## Writing Data
+### Writing Data
 
 ```
 system.time(save(a, file='data.Rdata'))
