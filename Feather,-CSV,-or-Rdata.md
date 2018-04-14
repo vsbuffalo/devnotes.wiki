@@ -8,6 +8,8 @@ You have a large tabular dataset created on a server, and you need to transfer i
 
  - Feather is smaller than CSV, and reads and writes a lot faster. If your pipeline is tabular data, feather is a good approach.
 
+The data file in R is 7,384,600 x 19, ~ 0.9Gb.
+
 ## Data Size
 
 ```
