@@ -25,7 +25,7 @@ So, Rdata transfers fast across networks
 
 ```
 > system.time(d <- read_csv('data.csv'))
-   user  system elapsed
+user  system elapsed
  36.833   5.432  52.843
 > system.time(d <- read_feather('data.feather'))                                                                                                                user  system elapsed                                                                                                                                                             0.732   1.025   3.362
 > system.time(d <- load('data.Rdata'))                                                                                                                          user  system elapsed                                                                                                                                                             2.451   0.183   2.643
