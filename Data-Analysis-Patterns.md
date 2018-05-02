@@ -3,16 +3,18 @@
 Suppose you have files with semantic names, like `sampleA_rep01.tsv`, `sampleA_rep02.tsv`, ..., `sampleC_rep01.tsv`. You want to load in and combine all data, and extract relevant metadata into columns. How do you do this? Tidyverse to the rescue:
 
 ```r
-
+### example setup:
+DIR <- 'path/to/data' # change to directory you can write files to.
 # filenames to make example work:
 files <- c('sampleA_rep01.tsv', 'sampleA_rep02.tsv','sampleB_rep01.tsv', 
            'sampleB_rep02.tsv', 'sampleC_rep01.tsv', 'sampleC_rep02.tsv')
 
 # write test files for example (iris a bunch of times)
-walk(files, ~ write_tsv(iris, file.path('path/to/data', .)))
+walk(files, ~ write_tsv(iris, file.path(DIR, .)))
 
+### Pattern:
 # normally you would do:
-input_files <- list.files('path/to/data/', 
+input_files <- list.files(DIR, 
                           pattern='sample.*\\.tsv', full.names=TRUE)
 
 # main pattern:
