@@ -12,16 +12,20 @@ files <- c('sampleA_rep01.tsv', 'sampleA_rep02.tsv','sampleB_rep01.tsv',
 walk(files, ~ write_tsv(iris, file.path('path/to/data', .)))
 
 # normally you would do:
-input_files <- list.files('path/to/data/', pattern='sample.*\\.tsv', full.names=TRUE)
+input_files <- list.files('path/to/data/', 
+                          pattern='sample.*\\.tsv', full.names=TRUE)
 
 # main pattern:
 all_data <- tibble(file=input_files) %>% 
-   # read data in (note: in general, best to pass col_names and col_types to map)
+   # read data in (note: in general, best to 
+   # pass col_names and col_types to map)
    mutate(data=map(file, read_tsv)) %>% 
-   # get the file basename (no path); if your metadata is in the path, change accordingly!
+   # get the file basename (no path); if 
+   # your metadata is in the path, change accordingly!
    mutate(basename=basename(file)) %>% 
    # extract out the metadata from the base filename
-   extract(file, into=c('sample', 'rep'), regex='sample([^_]+)_rep([^_]+)\\.tsv') %>% 
+   extract(file, into=c('sample', 'rep'), 
+           regex='sample([^_]+)_rep([^_]+)\\.tsv') %>% 
    unnest(data)
 
 ```
