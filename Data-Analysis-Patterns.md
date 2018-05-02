@@ -43,4 +43,5 @@ Before the `unnest()`, the data looks like:
 3 sampleB_rep01.tsv <tibble [150 × 5]> B      01
 4 sampleB_rep02.tsv <tibble [150 × 5]> B      02
 5 sampleC_rep01.tsv <tibble [150 × 5]> C      01
+6 sampleC_rep02.tsv <tibble [150 × 5]> C      02
 ```
