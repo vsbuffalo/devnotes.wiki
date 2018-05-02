@@ -26,7 +26,7 @@ all_data <- tibble(file=input_files) %>%
    # your metadata is in the path, change accordingly!
    mutate(basename=basename(file)) %>% 
    # extract out the metadata from the base filename
-   extract(file, into=c('sample', 'rep'), 
+   extract(basename, into=c('sample', 'rep'), 
            regex='sample([^_]+)_rep([^_]+)\\.tsv') %>% 
    unnest(data)
 
