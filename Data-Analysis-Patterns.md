@@ -13,11 +13,11 @@ files <- c('sampleA_rep01.tsv', 'sampleA_rep02.tsv','sampleB_rep01.tsv',
 walk(files, ~ write_tsv(iris, file.path(DIR, .)))
 
 ### Pattern:
-# normally you would do:
+# grab all files programmatically: 
 input_files <- list.files(DIR, 
                           pattern='sample.*\\.tsv', full.names=TRUE)
 
-# main pattern:
+# data loading pattern:
 all_data <- tibble(file=input_files) %>% 
    # read data in (note: in general, best to 
    # pass col_names and col_types to map)
