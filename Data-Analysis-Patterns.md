@@ -28,6 +28,19 @@ all_data <- tibble(file=input_files) %>%
    # extract out the metadata from the base filename
    extract(basename, into=c('sample', 'rep'), 
            regex='sample([^_]+)_rep([^_]+)\\.tsv') %>% 
-   unnest(data)
+   unnest(data)  # optional, depends on what you need.
 
+```
+
+Before the `unnest()`, the data looks like: 
+
+```
+# A tibble: 6 x 4
+  file              data               sample rep
+* <chr>             <list>             <chr>  <chr>
+1 sampleA_rep01.tsv <tibble [150 × 5]> A      01
+2 sampleA_rep02.tsv <tibble [150 × 5]> A      02
+3 sampleB_rep01.tsv <tibble [150 × 5]> B      01
+4 sampleB_rep02.tsv <tibble [150 × 5]> B      02
+5 sampleC_rep01.tsv <tibble [150 × 5]> C      01
 ```
