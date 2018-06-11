@@ -49,7 +49,7 @@ Before the `unnest()`, the data looks like:
 
 ## Spreading multiple columns with gather/unite/spread
 
-This is useful if you have data with multiple columns `A`, `B`, etc. that each need a lower/mean/upper summary statistic calculated on them, and you want as your end result `A_lower, A_mean, A_upper, B_lower, B_mean, B_upper`, etc. The trick to spreading multiple columns like this is to realize you need to do a `gather()` + `unite()` first:
+This is useful if you have data with multiple columns `A`, `B`, etc. that each need a lower/mean/upper summary statistic calculated on them, and you want as your end result `A_lower, A_mean, A_upper, B_lower, B_mean, B_upper`, etc. The trick to spreading multiple columns like this is to realize you need to do a `gather()` + `unite()` first. This could probably be made more efficient, but this is a quick readable version:
 
 ```r
 library(tidyverse)
