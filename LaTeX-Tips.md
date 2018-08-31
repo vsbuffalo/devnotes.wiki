@@ -92,3 +92,6 @@ and others like:
 this lead to these different errors, seemingly at random (a giant headache to debug).
 
 
+## Resources
+
+- [LateX tips for thesis writing](https://github.com/EBI-predocs/latex-thesis)
