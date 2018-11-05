@@ -1,3 +1,4 @@
+- [Regions of highest twin incidence rates](https://en.wikipedia.org/wiki/Populated_places_with_highest_incidence_of_multiple_birth)
 
 - *On Trust in the Heart* (Seng-ts'an)
     > The Perfect Way is only difficult for those who pick and choose; 
@@ -5,7 +6,6 @@ Do not like, do not dislike; all will then be clear.
 Make a hairbreadth difference, and Heaven and Earth are set apart; 
 If you want the truth to stand clear before you, never be for or against. 
 The struggle between "for" and "against" is the mind's worst disease; 
-
 
 - [Is Sociogenomics Racist](https://quillette.com/2018/10/15/is-sociogenomics-racist/)
 
@@ -15,6 +15,20 @@ The struggle between "for" and "against" is the mind's worst disease;
 
     > [being more careful about the is-ought transition would] subvert all the vulgar systems of morality, and let us see, that the distinction of vice and virtue is not founded merely on the relations of objects, nor is perceiv’d by reason”  [source](https://ebooks.adelaide.edu.au/h/hume/david/h92t/B3.1.1.html)
 
+-[Rich Kids Study English](https://www.theatlantic.com/business/archive/2015/07/college-major-rich-families-liberal-arts/397439/) — college major by parental income. 
+
 - [The Alternative to Ideology](https://niskanencenter.org/blog/the-alternative-to-ideology/)
 
     Ideologies are, in essence, a "clean and well-lit prison of one idea" that promote [motivated cognition](https://en.wikipedia.org/wiki/Motivated_cognition). 
+
+- [Gender Gap in science, interactive tool](https://lukeholman.github.io/genderGap/) from [a nice paper](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2004956) by Luke Holman et al. 
+
+- The Economist on the gender pay gap, [here](https://www.economist.com/graphic-detail/2017/08/01/are-women-paid-less-than-men-for-the-same-work) and [here](https://www.economist.com/international/2017/10/07/the-gender-pay-gap)
+
+- [Parents spend more time with their offspring](https://www.economist.com/graphic-detail/2017/11/27/parents-now-spend-twice-as-much-time-with-their-children-as-50-years-ago) across countries. 
+
+- the [15 to 1 gender gap in prison rates](https://www.statista.com/chart/11573/gender-of-inmates-in-us-federal-prisons-and-general-population/)
+
+- [OECD on closing the gender gap in Nordic countries](https://www.oecd.org/els/emp/last-mile-longest-gender-nordic-countries-brief.pdf). Not sure what to make of the [Nordic paradox](https://www.theatlantic.com/science/archive/2018/02/the-more-gender-equality-the-fewer-women-in-stem/553592/). Original [paper here](http://journals.sagepub.com/doi/abs/10.1177/0956797617741719?journalCode=pssa) — the authors IMO should emphasize that there's a gender gap in self-efficacy. Janet Hyde [sees this in her data too](https://www.annualreviews.org/doi/abs/10.1146/annurev-psych-010213-115057), as well as support for the GMVH.
+
+- [Education is the most popular doctoral degree for underrepresented groups](https://www.humanitiesindicators.org/content/indicatordoc.aspx?i=46) 
