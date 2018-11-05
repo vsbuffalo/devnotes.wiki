@@ -34,3 +34,6 @@ The struggle between "for" and "against" is the mind's worst disease;
 - [Education is the most popular doctoral degree for underrepresented groups](https://www.humanitiesindicators.org/content/indicatordoc.aspx?i=46) 
 
 - [Illuminating women's hidden contribution to the foundation of theoretical population genetics](https://www.biorxiv.org/content/early/2018/07/05/360933). My own field, highlighting the general trend that women once dominated computer science and particularly software engineering, but this changed with advent of the PC and its targeted ad campaign towards boys. 
+
+- [Suspension rates by county/ethnicity](https://www2.ed.gov/policy/gen/guid/school-discipline/data.html). Obama's DoE reviewed this type of data and this lead to changes such as this in [Minneapolis](
+http://www.startribune.com/mpls-schools-to-make-suspending-children-of-color-more-difficult/281999171/). Haidt misrepresents this case in his [Two incompatible sacred values in American universities](https://www.youtube.com/watch?v=Gatn5ameRr8)
