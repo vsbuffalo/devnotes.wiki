@@ -37,3 +37,5 @@ The struggle between "for" and "against" is the mind's worst disease;
 
 - [Suspension rates by county/ethnicity](https://www2.ed.gov/policy/gen/guid/school-discipline/data.html). Obama's DoE reviewed this type of data and this lead to changes such as this in [Minneapolis](
 http://www.startribune.com/mpls-schools-to-make-suspending-children-of-color-more-difficult/281999171/). Haidt misrepresents this case in his [Two incompatible sacred values in American universities](https://www.youtube.com/watch?v=Gatn5ameRr8)
+
+- [Why selection bias is the most powerful force in education](https://fredrikdeboer.com/2017/03/29/why-selection-bias-is-the-most-powerful-force-in-education/).
