@@ -15,7 +15,7 @@ The struggle between "for" and "against" is the mind's worst disease;
 
     > [being more careful about the is-ought transition would] subvert all the vulgar systems of morality, and let us see, that the distinction of vice and virtue is not founded merely on the relations of objects, nor is perceiv’d by reason”  [source](https://ebooks.adelaide.edu.au/h/hume/david/h92t/B3.1.1.html)
 
--[Rich Kids Study English](https://www.theatlantic.com/business/archive/2015/07/college-major-rich-families-liberal-arts/397439/) — college major by parental income. 
+- [Rich Kids Study English](https://www.theatlantic.com/business/archive/2015/07/college-major-rich-families-liberal-arts/397439/) — college major by parental income. 
 
 - [The Alternative to Ideology](https://niskanencenter.org/blog/the-alternative-to-ideology/)
 
