@@ -39,3 +39,11 @@ The struggle between "for" and "against" is the mind's worst disease;
 http://www.startribune.com/mpls-schools-to-make-suspending-children-of-color-more-difficult/281999171/). Haidt misrepresents this case in his [Two incompatible sacred values in American universities](https://www.youtube.com/watch?v=Gatn5ameRr8)
 
 - [Why selection bias is the most powerful force in education](https://fredrikdeboer.com/2017/03/29/why-selection-bias-is-the-most-powerful-force-in-education/).
+
+## Biopyschosocial models of pain, chronic pain, etc. 
+
+- Wired article on how the [placebo effect is growing stronger](https://www.wired.com/2009/08/ff-placebo-effect/). Even drugs like prozac are faltering in recent tests because the placebo effect has grown stronger. Placebo based trials are less than 100 years old — see [Henry Beecher](https://en.wikipedia.org/wiki/Henry_K._Beecher). 
+
+    > The fact that even dummy capsules can kick-start the body's recovery engine became a problem for drug developers to overcome, rather than a phenomenon that could guide doctors toward a better understanding of the healing process and how to drive it most effectively.
+
+- [NYT article on placebo effect](https://www.nytimes.com/2018/11/07/magazine/placebo-effect-medicine.html).
