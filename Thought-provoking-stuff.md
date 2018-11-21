@@ -7,6 +7,8 @@ Make a hairbreadth difference, and Heaven and Earth are set apart;
 If you want the truth to stand clear before you, never be for or against. 
 The struggle between "for" and "against" is the mind's worst disease; 
 
+- [Usual awesomeness of SSC talking about racism/sexism and what works to address it](http://slatestarcodex.com/2013/04/20/social-justice-for-the-highly-demanding-of-rigor/). Sadly a critical link is broken.
+
 - [Is Sociogenomics Racist](https://quillette.com/2018/10/15/is-sociogenomics-racist/)
 
 - [For Sociobiology](https://www.nybooks.com/articles/1975/12/11/for-sociobiology/)
