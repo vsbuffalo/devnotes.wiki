@@ -44,6 +44,8 @@ http://www.startribune.com/mpls-schools-to-make-suspending-children-of-color-mor
 
 ## Biopyschosocial models of pain, chronic pain, etc. 
 
+- [Pain is Weird](https://www.painscience.com/articles/pain-is-weird.php) by the terrific Pain Science blog of Paul Ingraham is a terrific read on how pain actually works.
+
 - Wired article on how the [placebo effect is growing stronger](https://www.wired.com/2009/08/ff-placebo-effect/). Even drugs like prozac are faltering in recent tests because the placebo effect has grown stronger. Placebo based trials are less than 100 years old — see [Henry Beecher](https://en.wikipedia.org/wiki/Henry_K._Beecher). 
 
     > The fact that even dummy capsules can kick-start the body's recovery engine became a problem for drug developers to overcome, rather than a phenomenon that could guide doctors toward a better understanding of the healing process and how to drive it most effectively.
