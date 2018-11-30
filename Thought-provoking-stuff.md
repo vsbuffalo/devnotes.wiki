@@ -51,3 +51,5 @@ http://www.startribune.com/mpls-schools-to-make-suspending-children-of-color-mor
     > The fact that even dummy capsules can kick-start the body's recovery engine became a problem for drug developers to overcome, rather than a phenomenon that could guide doctors toward a better understanding of the healing process and how to drive it most effectively.
 
 - [NYT article on placebo effect](https://www.nytimes.com/2018/11/07/magazine/placebo-effect-medicine.html).
+
+- [Yoga is actually quite dangerous](https://www.nytimes.com/2012/01/08/magazine/how-yoga-can-wreck-your-body.html?_r=0)
