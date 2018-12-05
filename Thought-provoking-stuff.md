@@ -53,3 +53,5 @@ http://www.startribune.com/mpls-schools-to-make-suspending-children-of-color-mor
 - [NYT article on placebo effect](https://www.nytimes.com/2018/11/07/magazine/placebo-effect-medicine.html).
 
 - [Yoga is actually quite dangerous](https://www.nytimes.com/2012/01/08/magazine/how-yoga-can-wreck-your-body.html?_r=0)
+
+- [The scorecard for vitamins/supplements](https://www.health.harvard.edu/staying-healthy/supplements-a-scorecard)
