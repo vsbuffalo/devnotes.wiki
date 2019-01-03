@@ -1,5 +1,6 @@
 - [Campbell's law](https://en.wikipedia.org/wiki/Campbell%27s_law):
      > The more any quantitative social indicator is used for social decision-making, the more subject it will be to corruption pressures and the more apt it will be to distort and corrupt the social processes it is intended to monitor.
+
    Goes well with the hilarious [cobra effect](https://en.wikipedia.org/wiki/Cobra_effect).
 
 - [Regions of highest twin incidence rates](https://en.wikipedia.org/wiki/Populated_places_with_highest_incidence_of_multiple_birth)
