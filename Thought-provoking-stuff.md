@@ -1,3 +1,17 @@
+## Cosmai Shalizi's posts on *g*, intelligence, heritability, etc.
+
+- A dialogue on [plasticity and intelligence](http://bactra.org/weblog/494.html), [in two parts](http://bactra.org/weblog/494.html).
+
+- Shalizi *really* likes the work of Gary Marcus, especially [this essay](http://bostonreview.net/archives/BR28.6/marcus.html)
+
+- He also points to the Kempthorne article on [heritability and IQ](https://www.jstor.org/stable/2529584?seq=1#metadata_info_tab_contents)
+
+- On [Heritability and Malleability of IQ](http://bactra.org/weblog/520.html)
+
+- [g, a statistical myth](http://bactra.org/weblog/523.html)
+
+http://bactra.org/weblog/523.html
+
 - [Campbell's law](https://en.wikipedia.org/wiki/Campbell%27s_law):
      > The more any quantitative social indicator is used for social decision-making, the more subject it will be to corruption pressures and the more apt it will be to distort and corrupt the social processes it is intended to monitor.
 
