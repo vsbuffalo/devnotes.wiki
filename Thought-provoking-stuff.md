@@ -12,6 +12,8 @@
 
 ## Random Stuff
 
+- Pinker, [An Instinct to Acquire an Art](http://www.inf.fu-berlin.de/lehre/pmo/eng/Pinker-Instinct.pdf)
+
 - [Campbell's law](https://en.wikipedia.org/wiki/Campbell%27s_law):
      > The more any quantitative social indicator is used for social decision-making, the more subject it will be to corruption pressures and the more apt it will be to distort and corrupt the social processes it is intended to monitor.
 
