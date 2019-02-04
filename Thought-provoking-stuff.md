@@ -10,7 +10,7 @@
 
 - [g, a statistical myth](http://bactra.org/weblog/523.html)
 
-http://bactra.org/weblog/523.html
+## Random Stuff
 
 - [Campbell's law](https://en.wikipedia.org/wiki/Campbell%27s_law):
      > The more any quantitative social indicator is used for social decision-making, the more subject it will be to corruption pressures and the more apt it will be to distort and corrupt the social processes it is intended to monitor.
