@@ -12,6 +12,8 @@
 
 ## Random Stuff
 
+- A [collection of quotes](http://nathancofnas.com/what-prominent-biologists-think-of-stephen-jay-gould/) from respectable folks (Lewontin, Maynard-Smith, etc) arguing Gould was a bit of a charlatan. 
+
 - Pinker, [An Instinct to Acquire an Art](http://www.inf.fu-berlin.de/lehre/pmo/eng/Pinker-Instinct.pdf)
 
 - [Campbell's law](https://en.wikipedia.org/wiki/Campbell%27s_law):
