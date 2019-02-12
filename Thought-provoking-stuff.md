@@ -1,3 +1,15 @@
+## Global Poverty
+
+The debate whether global poverty has decreased fascinates me. My current thinking is that the spread of markets have drastically reduced poverty globally, while decreasing inequality — most of this is covered over a pre-industrial term period by Clark's first book. Inequality is still excessively high; compare an average life in the US versus sub-Saharan Africa. This recently sparked a controversy, covered well by [this Vox piece](https://www.vox.com/future-perfect/2019/2/12/18215534/bill-gates-global-poverty-chart). See a follow up by [Branko Milanovic](https://glineq.blogspot.com/2019/02/global-poverty-over-long-term.html), and a [Coyne/Pinker blog post](https://whyevolutionistrue.wordpress.com/2019/01/31/is-the-world-really-getting-poorer-a-response-to-that-claim-by-steve-pinker/). Pinker's reply is great, and clearly Hickel is up to some stupid romanticization of subsistence farming: 
+
+   > Prior to colonisation, most people lived in subsistence economies where they enjoyed access to abundant commons – land, water, forests, livestock and robust systems of sharing and reciprocity.
+
+Milanovic has a better take:
+
+> Even more dramatic were, as Hickel points out, the changes that occurred during the Industrial Revolution. Many activities performed within households became monetized while people were often physically chased away from, or disposed of, land, water and other rights that they had enjoyed for free. I do not need to go into too many examples there—just take the enclosures, or the land dispossession of Africans. This was not solely a transfer of wealth, but seriously reduced income of those who had the right to the usus fructus of land, water or other resources. Their reduced access to the actual goods and services was not recorded in any income statistics. It is thus reasonable to think that both GDP growth rates and the decline in poverty were overestimated.
+
+[Noah Smith on decolonialization](https://www.bloomberg.com/opinion/articles/2018-10-18/why-the-developing-world-started-gaining-on-the-west), with a good point [in this tweet](https://twitter.com/Noahpinion/status/1095381313132027904).
+
 ## Cosmai Shalizi's posts on *g*, intelligence, heritability, etc.
 
 - A dialogue on [plasticity and intelligence](http://bactra.org/weblog/494.html), [in two parts](http://bactra.org/weblog/494.html).
