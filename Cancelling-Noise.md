@@ -1,0 +1,1 @@
+- [A nice review](https://remembereverything.org/block-out-noise-work-studying/) of ways to block out noise in an office. Conversations are hard; noise-cancelling headphones don't work for conversation. This article suggests 3M Peltor X-Series X5A earmuffs. 
