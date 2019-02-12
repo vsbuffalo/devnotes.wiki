@@ -10,6 +10,8 @@ Milanovic has a better take:
 
 [Noah Smith on decolonialization](https://www.bloomberg.com/opinion/articles/2018-10-18/why-the-developing-world-started-gaining-on-the-west), with a good point [in this tweet](https://twitter.com/Noahpinion/status/1095381313132027904).
 
+Hasell and Roser's [response is good](https://ourworldindata.org/extreme-history-methods)
+
 ## Cosmai Shalizi's posts on *g*, intelligence, heritability, etc.
 
 - A dialogue on [plasticity and intelligence](http://bactra.org/weblog/494.html), [in two parts](http://bactra.org/weblog/494.html).
