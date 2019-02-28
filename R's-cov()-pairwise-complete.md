@@ -21,3 +21,12 @@ b = scale(a, scale=FALSE); sum(b[, 1] * b[, 2], na.rm=TRUE)
 ```
 
 What's going on? Note that I get this same result with my Python numpy implementation. 
+
+Note the variances are as expected: 
+
+```r
+> b = scale(a, scale=FALSE); sum(b[, 1] * b[, 1], na.rm=TRUE) / 2
+[1] 2.333333
+> b = scale(a, scale=FALSE); sum(b[, 2] * b[, 2], na.rm=TRUE) / 2
+[1] 13
+```
