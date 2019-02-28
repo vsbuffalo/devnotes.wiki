@@ -16,7 +16,7 @@ cov(a, use='pairwise.complete')
 Now, let's do this by hand — we calculate the covariance by mean-centering the elements and taking the inner product, and dividing by 1 (N - 1 for an unbiased estimator, since we lose a df on the mean, and the number of pairwise complete cases is 2):
 
 ```r
-> b = scale(a, scale=FALSE); sum(b[, 1] * b[, 2], na.rm=TRUE)
+b = scale(a, scale=FALSE); sum(b[, 1] * b[, 2], na.rm=TRUE)
 [1] -10.66667
 ```
 
