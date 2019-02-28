@@ -1,4 +1,4 @@
-An [MRE](https://robjhyndman.com/hyndsight/minimal-reproducible-examples/):
+I cannot tell if this is a bug, or something about the pairwise complete implementation I'm missing. An [MRE](https://robjhyndman.com/hyndsight/minimal-reproducible-examples/):
 
 ```r
 a <- matrix(c(4, 1, 3, NA, 1, 8, NA, 3), byrow=TRUE, ncol=2)
