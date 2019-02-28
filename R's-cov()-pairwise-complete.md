@@ -30,3 +30,12 @@ Note the variances are as expected:
 > b = scale(a, scale=FALSE); sum(b[, 2] * b[, 2], na.rm=TRUE) / 2
 [1] 13
 ```
+
+One possibility is that this is due to numeric stability issues. Let's look at the calculation:
+
+```
+4/3 * -3 + -5/3 * 4
+-12/3 - 20/3
+-32/3 = -10.666...
+```
+which matches my result.
