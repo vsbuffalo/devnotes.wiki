@@ -39,3 +39,9 @@ One possibility is that this is due to numeric stability issues. Let's look at t
 -32/3 = -10.666...
 ```
 which matches my result.
+
+**Solution**: From [Wrathematics](https://twitter.com/wrathematics/status/1101504209613193216):
+
+> In your (@vsbuffalo) example, you should calculate the means as (4+1)/2 and (1+8)/2. Then ((4-2.5)*(1-4.5)+(1-2.5)*(8-4.5))/1 = 10.5.
+
+This surprises me a bit, but does make sense. It seems we get a better estimate of the mean with all data, but this could introduce bias. Will have to tinker with the underlying estimators later.
