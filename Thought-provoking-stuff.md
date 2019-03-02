@@ -2,6 +2,10 @@
 
 [This is a phenomenal article](https://www.chronicle.com/interactives/is-email-making-professors-stupid), worthy of a slow, methodical read that you don't have the time to give it since you're too busy answering emails or checking Twitter. 
 
+## On controversial historical figures
+
+Enjoyed [this take](https://bigthink.com/culture-religion/why-sexist-and-racist-philosophers-might-still-be-admirable-2630108741).
+
 ## Global Poverty
 
 The debate whether global poverty has decreased fascinates me. My current thinking is that the spread of markets have drastically reduced poverty globally, while decreasing inequality — most of this is covered over a pre-industrial term period by Clark's first book. Inequality is still excessively high; compare an average life in the US versus sub-Saharan Africa. This recently sparked a controversy, covered well by [this Vox piece](https://www.vox.com/future-perfect/2019/2/12/18215534/bill-gates-global-poverty-chart). See a follow up by [Branko Milanovic](https://glineq.blogspot.com/2019/02/global-poverty-over-long-term.html), and a [Coyne/Pinker blog post](https://whyevolutionistrue.wordpress.com/2019/01/31/is-the-world-really-getting-poorer-a-response-to-that-claim-by-steve-pinker/). Pinker's reply is great, and clearly Hickel is up to some stupid romanticization of subsistence farming: 
