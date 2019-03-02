@@ -4,7 +4,11 @@
 
 ## On controversial historical figures
 
-Enjoyed [this take](https://bigthink.com/culture-religion/why-sexist-and-racist-philosophers-might-still-be-admirable-2630108741).
+Enjoyed [this take](https://bigthink.com/culture-religion/why-sexist-and-racist-philosophers-might-still-be-admirable-2630108741), 
+
+> Why do so many find it impossible to believe that any so-called genius could fail to see that their prejudices were irrational and immoral? One reason is that our culture has its own deep-seated and mistaken assumption: that the individual is an autonomous human intellect independent from the social environment. Even a passing acquaintance with psychology, sociology or anthropology should squash that comfortable illusion. The enlightenment ideal that we can and should all think for ourselves should not be confused with the hyper-enlightenment fantasy that we can think all by ourselves. Our thinking is shaped by our environment in profound ways that we often aren't even aware of. Those who refuse to accept that they are as much limited by these forces as anyone else have delusions of intellectual grandeur.
+>
+>When a person is so deeply embedded in an immoral system, it becomes problematic to attribute individual responsibility. This is troubling because we are wedded to the idea that the locus of moral responsibility is the perfectly autonomous individual.
 
 ## Global Poverty
 
