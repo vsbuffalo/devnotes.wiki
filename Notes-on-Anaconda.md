@@ -37,7 +37,16 @@ $ conda config --add channels bioconda
 $ conda config --add channels conda-forge
 ```
 
-These are the essential channels as far as I know.
+These are the essential channels as far as I know. They must be added in this order, so the `~/.condarc` file looks like:
+
+```bash
+$ cat ~/.condarc
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+
+```
 
 ## Building an environment interactively
 
@@ -108,7 +117,7 @@ r-tidyverse               1.1.1                  r3.4.1_0    r
 Now, we can export the environment to a
 [YAML](https://en.wikipedia.org/wiki/YAML) file which can be used to mirror the
 environment elsewhere. **However, this is not recommended for maintaining
-project environments**. The reason is that `conda env export` returns all
+project environments** ([source](https://stackoverflow.com/questions/39280638/how-to-share-conda-environments-across-platforms)). The reason is that `conda env export` returns all
 packages *and their dependencies* installed, some of which may be OS X-specific
 and not portable to Linux servers. A better approach is to maintain a
 **minimal** list of packages used by your project, and let Conda find the
