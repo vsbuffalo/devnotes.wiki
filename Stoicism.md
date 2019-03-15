@@ -20,6 +20,8 @@ An extreme example of Stoicism in practice is that of James Stockdale, a pilot f
 
 ## Epictetus 
 
+Epictetus was a 2nd century slave turned philosopher/teacher.
+
 Speaking about not getting angry at slaves (Enchiridion, 12.2):
 
 > Starting with things of little value—a bit of spilled oil, a little stolen wine—repeat to yourself: ‘For such a small price, I buy tranquillity.’
@@ -36,3 +38,11 @@ Elizabeth Colbert on *[Seneca](https://www.newyorker.com/magazine/2015/02/02/sto
 
 Elif Batuman on *[How to be a Stoic](https://www.newyorker.com/magazine/2016/12/19/how-to-be-a-stoic)*.
 
+- "live according to nature". There are some nice quotes [here](http://themantle.com/philosophy/why-stoicism-matters-today) on Stoicism in modern society. 
+
+    > The Stoic bet, in other words, is that once you’re on your deathbed, you won’t be looking back at your life and think: “if only I had accumulated a bit more money!” More likely, you will want to think -- and you will, if you acted virtuously: “I’ve been a decent human being, and my friends and family loved me.”
+
+    Includes a nice quote from Epictetus: 
+    > When you are about to take something in hand, remind yourself what manner of thing it is. If you are going to bathe put before your mind what happens in the bath—water pouring over some, others being jostled, some reviling, others stealing; and you will set to work more securely if you say to yourself at once: ‘I want to bathe, and I want to keep my will in harmony with nature,’ and so in each thing you do; for in this way, if anything turns up to hinder you in your bathing, you will be ready to say, ‘I did not want only to bathe, but to keep my will in harmony with nature, and I shall not so keep it, if I lose my temper at what happens.’
+
+    > Make it your study then to confront every harsh impression with the words, ‘You are but an impression, and not at all what you seem to be.’ Then test it by those rules that you possess; and first by this—the chief test of all—’Is it concerned with what is in our power or with what is not in our power?’ And if it is concerned with what is not in our power, be ready with the answer that it is nothing to you.
