@@ -38,7 +38,7 @@ Elizabeth Colbert on *[Seneca](https://www.newyorker.com/magazine/2015/02/02/sto
 
 Elif Batuman on *[How to be a Stoic](https://www.newyorker.com/magazine/2016/12/19/how-to-be-a-stoic)*.
 
-- "live according to nature". There are some nice quotes [here](http://themantle.com/philosophy/why-stoicism-matters-today) on Stoicism in modern society. 
+[Massimo Pigliucci on his new book](http://themantle.com/philosophy/why-stoicism-matters-today). Emphasizes "live according to nature". There are some nice quotes from the blog post on Stoicism in modern society below.
 
     > The Stoic bet, in other words, is that once you’re on your deathbed, you won’t be looking back at your life and think: “if only I had accumulated a bit more money!” More likely, you will want to think -- and you will, if you acted virtuously: “I’ve been a decent human being, and my friends and family loved me.”
 
