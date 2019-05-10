@@ -2,6 +2,10 @@
 
 [This is a phenomenal article](https://www.chronicle.com/interactives/is-email-making-professors-stupid), worthy of a slow, methodical read that you don't have the time to give it since you're too busy answering emails or checking Twitter. 
 
+## Peter Godfrey-Smith on Tolerance 
+
+https://theconversation.com/after-charlottesville-how-we-define-tolerance-becomes-a-key-question-83793 — I pretty much love everything PGS writes...
+
 ## On controversial historical figures
 
 Enjoyed [this take](https://bigthink.com/culture-religion/why-sexist-and-racist-philosophers-might-still-be-admirable-2630108741), 
