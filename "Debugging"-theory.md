@@ -9,3 +9,5 @@ Below are some general notes.
 3. How is missing data handled? Could this be causing bias?
 
 4. How does it work when you (a) vary other parameters (like population size), or (b) break the relationship between parameters. This second point also comes from something I picked up from Chuck Langley; for example, if you burn in some simulations to hit some recombination-drift-mutation equilibrium, your level of LD depends on N. But your later dynamics may also depend on N in a different way. You need to decouple the two to really test how your theory depends on N.
+
+5. Step way back — often you're missing an obvious solution because you're in the weeds with the details.
