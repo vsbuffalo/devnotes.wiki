@@ -1,0 +1,11 @@
+One of the most interesting skills I've tried to learn from my advisor Graham Coop (who's quite a master at this) is debugging theory: how do you proceed when theory doesn't match computer simulations, and both either could be wrong?
+
+Below are some general notes.
+
+1. Are you implementing the right case? 
+
+2. Try a simpler case.
+
+3. How is missing data handled? Could this be causing bias?
+
+4. How does it work when you (a) vary other parameters (like population size), or (b) break the relationship between parameters. This second point also comes from something I picked up from Chuck Langley; for example, if you burn in some simulations to hit some recombination-drift-mutation equilibrium, your level of LD depends on N. But your later dynamics may also depend on N in a different way. You need to decouple the two to really test how your theory depends on N.
