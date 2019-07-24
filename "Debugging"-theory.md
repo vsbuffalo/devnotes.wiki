@@ -12,4 +12,6 @@ Below are some general notes.
 
 5. How does it work when you (a) vary other parameters (like population size), or (b) break the relationship between parameters. This second point also comes from something I picked up from Chuck Langley; for example, if you burn in some simulations to hit some recombination-drift-mutation equilibrium, your level of LD depends on N. But your later dynamics may also depend on N in a different way. You need to decouple the two to really test how your theory depends on N.
 
-6. Step way back — often you're missing an obvious solution because you're in the weeds with the details.
+6. Could it be numerical computing / floating point issues? For example, once I had code that calculated a conditional variance. Mathematica simplified this to a closed-form expression without sums, and I plugged the expression into code. After much debugging, the problem was a floating point underflow issue; the expression with the summations was way different and correct.
+
+7. Step way back — often you're missing an obvious solution because you're in the weeds with the details.
