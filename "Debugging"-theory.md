@@ -15,3 +15,7 @@ Below are some general notes.
 6. Could it be numerical computing / floating point issues? For example, once I had code that calculated a conditional variance. Mathematica simplified this to a closed-form expression without sums, and I plugged the expression into code. After much debugging, the problem was a floating point underflow issue; the expression with the summations was way different and correct.
 
 7. Step way back — often you're missing an obvious solution because you're in the weeds with the details.
+
+8. Incrementally remove sources of randomness. For example, if simulations get a random vector of allele frequencies from an SFS, set them all to 0.4 (not 0.5, as then a factor of two issue can emerge!!). Then compare this to theory. As you remove sources of randomness, the behavior should be better matched by the deterministic predictions. 
+
+9. If stuff's "fiddly" take a break and work on something else. Come back to it later.
