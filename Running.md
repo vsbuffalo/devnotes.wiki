@@ -4,4 +4,6 @@ I've run a trail race, and off and on for years. I've never really loved it, tho
 
  - [Run For Your Life](https://www.amazon.com/Run-Your-Life-Without-Well-Being/dp/110194630X)
 
-- [5 Running Blunders That Keep You Locked in the Injury Cycle](https://strengthrunning.com/2013/08/running-blunders-that-keep-you-in-the-injury-cycle/)
+- [5 Running Blunders That Keep You Locked in the Injury Cycle](https://strengthrunning.com/2013/08/running-blunders-that-keep-you-in-the-injury-cycle/). I could get this quote tattooed on my arm:
+
+    > Good runners think long-term and put in the work month after month. They don’t care that they’re not ready to race this weekend – they’re more interested in building the fitness they need six months from now.
