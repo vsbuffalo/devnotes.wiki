@@ -6,6 +6,10 @@
 
 https://theconversation.com/after-charlottesville-how-we-define-tolerance-becomes-a-key-question-83793 — I pretty much love everything PGS writes...
 
+## Post-Modernism 
+
+- Dawkin's review of *Intellectual Imposters* https://physics.nyu.edu/sokal/dawkins.html
+
 ## On controversial historical figures
 
 Enjoyed [this take](https://bigthink.com/culture-religion/why-sexist-and-racist-philosophers-might-still-be-admirable-2630108741), 
