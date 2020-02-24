@@ -21,7 +21,7 @@ $ tmux attach -t <project_name>
 
 ## Running Jupyter Lab on a Notebook and Editing with Tmux
 
-In the first tab, I often start a jupyter lab server instance, and then use SSH to tunnel that session to my local browser. I use this to start Jupyter lab:
+In the first tab, I often start a jupyter lab server instance, and then use SSH to tunnel that session to my local browser. I use this to start Jupyter lab on the server:
 
 ```
 # activate the relevant conda environment
@@ -30,7 +30,7 @@ $ jupyter lab --no-browser --port=8890.  # a different port per project
 
 Then on your local machine: 
 ```
-$ ssh -Y -N -L localhost:8892:localhost:8892 sesame &
+$ ssh -Y -N -L localhost:8892:localhost:8892 <servername> &
 # [I 05:36:08.592 LabApp] Use Control-C to stop this server and shut down all kernels (twice to skip confirmation).
 # [C 05:36:08.613 LabApp]
 
@@ -44,3 +44,4 @@ $  /Applications/Google\ Chrome.app/Contents/MacOS/Google\ Chrome --app='http://
 
 Where the token is the unit string Jupyter lab returns. Calling Google Chrome with `--app=<url>` launches a new minimal window (e.g. now browser bar), which is nice as it maximizes your notebook on the screen.
 
+Note that you should be putting all your frequently used servers in `.ssh/config` as named entries, so you can just do `ssh servername`. Additionally, you should be using key-based authentication (all of this is described in my [book](https://www.amazon.com/Bioinformatics-Data-Skills-Reproducible-Research/dp/1449367372/ref=sr_1_2?keywords=bioinformatics+data+skills&qid=1582563206&sr=8-2)).
