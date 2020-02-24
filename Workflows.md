@@ -4,16 +4,15 @@ All projects have Github repos, which I keep private until a project is preprint
 
 ## Tmux
 
-While I could develop locally and use git, rsync, or scp to sync the files, I find this tedious and time consuming. I much rather develop directly on the server. Often I need access to an editing terminal tab, and a shell tab, and often many more tabs to get work done. To emulate this on a server, I use [tmux](https://github.com/tmux/tmux) (tmux is short for Terminal Multiplexer). Since often I work on a few (sometimes related) projects at once, I use tmux sessions:
+While I could develop locally and use git, rsync, or scp to sync the files, I find this tedious and time consuming. I much rather develop directly on the server. After SSH'ing in, I need access to an editing terminal tab, and a shell tab, and often many more tabs to get work done. To emulate this on a server, I use [tmux](https://github.com/tmux/tmux) (tmux is short for Terminal Multiplexer). Since often I work on a few (sometimes related) projects at once, I use named tmux sessions:
 
 ```
 $ tmux new -s <project_name>
 ```
 
-Then I use `C-b c` to create new windows, `C-b p` to go to the previous tab, and `C-b n` to go to the next tab (that's about 95% of the tmux I use, occasionally I'll need to do something else). 
+Then I use `C-b c` to create new "tabs", `C-b p` to go to the previous tab, and `C-b n` to go to the next tab (that's about 95% of the tmux I use, occasionally I'll need to do something else, usually it's kill the current window if its misbehaving, `C-b &`). 
 
-Note that tmux will maintain all these tabs even during connection loss. You can intentionally detach a session with `C-b d`. Sessions can be reattached with:
-
+Note that tmux will maintain all these tabs even during connection loss. You can intentionally detach a session with `C-b d`. Sessions can then be reattached with:
 
 ```
 $ tmux attach -t <project_name> 
@@ -22,7 +21,7 @@ $ tmux attach -t <project_name>
 
 ## Running Jupyter Lab on a Notebook and Editing with Tmux
 
-In the first tab, I often start a jupyter lab server instance, and then use SSH to tunnel to my local browser. I use this to start Jupyter lab:
+In the first tab, I often start a jupyter lab server instance, and then use SSH to tunnel that session to my local browser. I use this to start Jupyter lab:
 
 ```
 # activate the relevant conda environment
@@ -43,5 +42,5 @@ $ ssh -Y -N -L localhost:8892:localhost:8892 sesame &
 $  /Applications/Google\ Chrome.app/Contents/MacOS/Google\ Chrome --app='http://localhost:8892/?token=<token here>'
 ```
 
-Where the token is the unit string Jupyter lab returns. 
+Where the token is the unit string Jupyter lab returns. Calling Google Chrome with `--app=<url>` launches a new minimal window (e.g. now browser bar), which is nice as it maximizes your notebook on the screen.
 
