@@ -4,7 +4,7 @@ All projects have Github repos, which I keep private until a project is preprint
 
 ## Tmux
 
-While I could develop locally and use git, rsync, or scp to sync the files, I find this tedious and time consuming. I much rather develop directly on the server. Often I need access to an editing terminal tab, and a shell tab, and often many more tabs to get work done. To emulate this on a server, I use [tmux](https://github.com/tmux/tmux](tmux is short for Terminal Multiplexer). Since often I work on a few (sometimes related) projects at once, I use tmux sessions:
+While I could develop locally and use git, rsync, or scp to sync the files, I find this tedious and time consuming. I much rather develop directly on the server. Often I need access to an editing terminal tab, and a shell tab, and often many more tabs to get work done. To emulate this on a server, I use [tmux][https://github.com/tmux/tmux](tmux is short for Terminal Multiplexer). Since often I work on a few (sometimes related) projects at once, I use tmux sessions:
 
 ```
 $ tmux new -s <project_name>
