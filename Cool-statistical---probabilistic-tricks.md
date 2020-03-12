@@ -1,0 +1,3 @@
+## The Rule of Three
+
+The [rule of three](https://en.wikipedia.org/wiki/Rule_of_three_%28statistics%29) puts an upper bound on the probability of an event given that no successes were observed in *n* trials. This was cleverly used in this [tweet by Carl Bergstrom](https://twitter.com/CT_Bergstrom/status/1237869774782091267) estimating an upper bound on the number of novel coronavirus cases in the US, given no celebrities had been infected (though Tom Hanks and his wife were infected shortly thereafter). The rule is that: the interval *[0, 3/n]* is a 95% confidence interval for the rate of occurrence of an event.
