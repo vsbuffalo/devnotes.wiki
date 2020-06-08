@@ -4,7 +4,7 @@
 
 ## 1984
 
-    It was intended as a warning about tendencies within liberal democracies, and that is how it has been read. The postwar Sovietization of Eastern Europe produced societies right out of Orwell’s pages, but American readers responded to “1984” as a book about loyalty oaths and McCarthyism. In the nineteen-seventies, it was used to comment on Nixon and Watergate. There was a bounce in readership in 1983-84—four million copies were sold that year—because, well, it was 1984. And in 2016 it got a bump from Trump.
+> It was intended as a warning about tendencies within liberal democracies, and that is how it has been read. The postwar Sovietization of Eastern Europe produced societies right out of Orwell’s pages, but American readers responded to “1984” as a book about loyalty oaths and McCarthyism. In the nineteen-seventies, it was used to comment on Nixon and Watergate. There was a bounce in readership in 1983-84—four million copies were sold that year—because, well, it was 1984. And in 2016 it got a bump from Trump.
 
 From the New Yorker's Louis Menand on [Orwell's 1984](https://www.newyorker.com/news/daily-comment/1984-at-seventy-why-we-still-read-orwells-book-of-prophecy)
 
