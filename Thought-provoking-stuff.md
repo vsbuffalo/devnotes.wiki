@@ -2,6 +2,10 @@
 
 [This is a phenomenal article](https://www.chronicle.com/interactives/is-email-making-professors-stupid), worthy of a slow, methodical read that you don't have the time to give it since you're too busy answering emails or checking Twitter. 
 
+## Epistemic Trespassing 
+
+Ballantyne and Dunning (of Dunning-Kruger) on covid19 and [epistemic trespassing](https://blogs.scientificamerican.com/observations/which-experts-should-you-listen-to-during-the-pandemic/)
+
 ## 1984
 
 > It was intended as a warning about tendencies within liberal democracies, and that is how it has been read. The postwar Sovietization of Eastern Europe produced societies right out of Orwell’s pages, but American readers responded to “1984” as a book about loyalty oaths and McCarthyism. In the nineteen-seventies, it was used to comment on Nixon and Watergate. There was a bounce in readership in 1983-84—four million copies were sold that year—because, well, it was 1984. And in 2016 it got a bump from Trump.
