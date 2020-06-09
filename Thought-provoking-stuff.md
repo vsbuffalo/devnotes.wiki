@@ -4,7 +4,7 @@
 
 ## Epistemic Trespassing 
 
-Ballantyne and Dunning (of Dunning-Kruger) on covid19 and [epistemic trespassing](https://blogs.scientificamerican.com/observations/which-experts-should-you-listen-to-during-the-pandemic/)
+Ballantyne and Dunning (of Dunning-Kruger) on covid19 and [epistemic trespassing](https://blogs.scientificamerican.com/observations/which-experts-should-you-listen-to-during-the-pandemic/).
 
 ## 1984
 
