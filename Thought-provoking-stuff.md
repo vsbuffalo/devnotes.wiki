@@ -16,6 +16,16 @@ From the New Yorker's Louis Menand on [Orwell's 1984](https://www.newyorker.com/
 
 https://theconversation.com/after-charlottesville-how-we-define-tolerance-becomes-a-key-question-83793 — I pretty much love everything PGS writes...
 
+## Cotton's op-ed, safetyism, free-speech activists, and contextualists 
+
+> But another potential problem runs in the opposite direction: What if Haidt and Lukianoff’s framework is applied too broadly, far beyond the boundaries of the liberal-arts campus? If the free-speech stalwarts worry about the narrowing of debate, then their critics worry about a dogmatic and overzealous kind of broadening. These critics—call them “contextualists”—are interested not in dismantling the bedrock value of free expression but in weighing it against other values. What if the arbiters of national discourse are so determined to let a thousand flowers bloom, so insistent that the marketplace of ideas can solve any problem, that they will come to see everything, even unvarnished overtures toward fascism, as so much constructive disagreement?
+
+A hard, nuanced topic well-covered by [this New Yorker piece](https://www.newyorker.com/news/daily-comment/the-tom-cotton-new-york-times-op-ed-and-the-tired-old-snowflake-defense).
+
+I am sympathetic to contextualism but also worried by the way it is so incapable of reconciling its views with rapidly change dissent norms, that could "fetter development... of any individual not in harmony with its ways" as John Stuart Mill puts it:
+
+> Protection, therefore, against tyranny of the magistrate is not enough: there needs protection also against the tyranny of the prevailing opinion and feeling; against the tendency of society to impose, by other means than civil penalties, its own ideas and practices as rules of conduct on those who dissent from them; to fetter the development, and, if possible, prevent the formation, of any individuality not in harmony with its ways, and compel all characters to fashion themselves upon the model of its own.
+
 ## Post-Modernism 
 
 - Dawkin's review of *Intellectual Imposters* https://physics.nyu.edu/sokal/dawkins.html
