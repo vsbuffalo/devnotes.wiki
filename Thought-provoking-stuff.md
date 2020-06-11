@@ -2,6 +2,16 @@
 
 [This is a phenomenal article](https://www.chronicle.com/interactives/is-email-making-professors-stupid), worthy of a slow, methodical read that you don't have the time to give it since you're too busy answering emails or checking Twitter. 
 
+## Omar Work on Natural Experiment work on Violent Protests and Elections
+
+F'ing incredible work, described in [The New Yorker](https://www.newyorker.com/news/q-and-a/how-violent-protests-change-politics).
+
+>What did you find in your research, specifically about the 1968 election?
+>
+> There has been a debate in social science for a long time about whether there was a backlash to the waves of violent protest in 1967 and 1968. Commonly, people will say “riot,” but I am using “violent protest” and “nonviolent protest” as the two categories. I looked at a hundred and thirty-seven violent protests that followed Martin Luther King, Jr.,’s assassination, in April, 1968. There is a bunch of evidence that protests are sensitive to weather, and when rain happens it is much less likely people engage in protests. And so we should expect that when there is more rainfall there is less likelihood that people will engage in protest, and when there is less rainfall there is more likelihood. So we get a crude natural experiment—it’s as if some places were randomly assigned a violent protest and some were not.
+>
+> And what I find is that, in the week following King’s assassination, when ninety-five per cent of those violent April protests occurred, if your county was proximate to violent protests, then that county voted six to eight percentage points more toward Nixon in November. But maybe there was something correlated with rainfall driving this result, and so to address the possibility of a confounding factor, like geography, I also looked at rainfall in periods where we should expect no effect of rainfall on voting—e.g., periods before and more than a few days after the assassination. This is called a placebo test. It is only rainfall in the one week after the assassination that predicts this conservative shift in November, and, in the absence of a plausible alternative story for why rainfall in April was predicting voting in November, the most obvious explanation is that the violent protests were the cause. And so we can then claim a causal relationship between violent protests and the shift away from the Democratic coalition.
+
 ## Epistemic Trespassing 
 
 Ballantyne and Dunning (of Dunning-Kruger) on covid19 and [epistemic trespassing](https://blogs.scientificamerican.com/observations/which-experts-should-you-listen-to-during-the-pandemic/).
