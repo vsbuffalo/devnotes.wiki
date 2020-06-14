@@ -2,6 +2,12 @@
 
 [This is a phenomenal article](https://www.chronicle.com/interactives/is-email-making-professors-stupid), worthy of a slow, methodical read that you don't have the time to give it since you're too busy answering emails or checking Twitter. 
 
+## Inequality in Higher Education
+
+> Yet what Yale’s community can’t do — and perhaps wouldn’t, if it could — is to dismantle its place in the engine of American inequality. For all of the decent people involved in that institution, there is no chance that it will ever voluntarily abandon its role as an incubator of the ruling class. To do so would be unthinkable. That’s the reality of higher education: ostensible leftists preside over the ever-accelerating accumulation of power, money, and privilege. A better way is possible, but it cannot be achieved from within campus.
+
+from [Freddie deBoer](https://www.jacobinmag.com/2017/05/yale-university-connecticut-state-budget-cuts)
+
 ## Omar Work on Natural Experiment work on Violent Protests and Elections
 
 F'ing incredible work, described in [The New Yorker](https://www.newyorker.com/news/q-and-a/how-violent-protests-change-politics).
