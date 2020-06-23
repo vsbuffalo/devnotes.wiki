@@ -6,6 +6,7 @@ from the [New Yorker](https://www.newyorker.com/culture/cultural-comment/richard
 
 > Foucault was a great philosopher. He worked tirelessly on behalf of prison reform for actual prisoners, and he was as canny as anyone about his own epistemological biases. Rorty and Foucault were, however, as temperamentally antithetical as two human beings can be. From intellectual habits that Rorty distrusted, Foucault moved on to a belief that Rorty detested. After exposing liberalism as a lie, Foucault then asserted that illiberalism was true to our nature. At times a fairly vulgar Nietzschean, he insisted that the substrate of our common reality, however we might suppress it, was cruelty. Shame is our hidden essence; the ugliest part of a thing is its truest part; being decent or kind or liberal is a sign of self-suppression or weakness; cynicism is knowledge. Here, the various tributaries of American nihilism flow into one another; a knowing passivity that regards cynicism as political courage leads to the rejection of liberal democracy on a juvenile dare. It was against just this sort of foolishness that Rorty wrote “Achieving Our Country.”
 
+It's worth reading Richard Rorty's [prophetic warning for America on Trump](https://www.vox.com/policy-and-politics/2017/2/9/14543938/donald-trump-richard-rorty-election-liberalism-conservatives), and his views of reformist versus cultural leftism too.
 
 
 ## Distraction
