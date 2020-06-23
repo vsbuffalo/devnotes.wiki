@@ -1,3 +1,13 @@
+## Rorty and Foucault 
+
+from the [New Yorker](https://www.newyorker.com/culture/cultural-comment/richard-rortys-philosophical-argument-for-national-pride):
+
+> Foucault rode this line perfectly. He said that all knowledge was inherently unstable, because it was historically contingent, and he built a new way of knowing around the master term “power.” The primal Foucauldian move is to locate abstract and universal rights, reason, and the notion of the human within concrete social practices, and show how they were coercive or hypocritical—or sadistic—from the start. The perfect symbol for liberal modernity is a prison, as governed by a panopticon, an instrument of universal surveillance. Point taken; but Rorty believed that, in addressing more or less all of humanity as his fellow-prisoners, Foucault was being decadent, and not simply because he was weakening the distinction between metaphorical and actual inmates. Foucault made seeing, or, really, seeing through, into a revolutionary activity, while implying that only an apocalyptic transformation in human thought might liberate us.
+
+> Foucault was a great philosopher. He worked tirelessly on behalf of prison reform for actual prisoners, and he was as canny as anyone about his own epistemological biases. Rorty and Foucault were, however, as temperamentally antithetical as two human beings can be. From intellectual habits that Rorty distrusted, Foucault moved on to a belief that Rorty detested. After exposing liberalism as a lie, Foucault then asserted that illiberalism was true to our nature. At times a fairly vulgar Nietzschean, he insisted that the substrate of our common reality, however we might suppress it, was cruelty. Shame is our hidden essence; the ugliest part of a thing is its truest part; being decent or kind or liberal is a sign of self-suppression or weakness; cynicism is knowledge. Here, the various tributaries of American nihilism flow into one another; a knowing passivity that regards cynicism as political courage leads to the rejection of liberal democracy on a juvenile dare. It was against just this sort of foolishness that Rorty wrote “Achieving Our Country.”
+
+
+
 ## Distraction
 
 [This is a phenomenal article](https://www.chronicle.com/interactives/is-email-making-professors-stupid), worthy of a slow, methodical read that you don't have the time to give it since you're too busy answering emails or checking Twitter. 
