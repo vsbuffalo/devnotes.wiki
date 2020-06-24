@@ -1,3 +1,19 @@
+## Steelmanning and Ideological Turing Tests
+
+Both [steelmanning](https://themerelyreal.wordpress.com/2012/12/07/steelmanning/) and [ideological Turing tests](https://www.lesswrong.com/posts/KjdP2WjWng6skwbY7/imitation-is-the-sincerest-form-of-argument) are ways to have better arguments. 
+
+Conor Friedersdorf's also has an [article on Steelmanning](https://www.theatlantic.com/politics/archive/2017/06/the-highest-form-of-disagreement/531597/). This quote is enjoyable: 
+
+>Democracy is a contact sport. Everyone gets bruises. Even the winners. And the kind of bickering we see today is not only unproductive.
+
+>It's cowardly.
+
+>If you don't have the guts to focus on ideas and stop tearing down individuals, you belong in the stands, not on the field. I want more leaders who are brave enough to focus on ideas and not ad hominem attacks. I want more leaders who are willing to say, “I hate everything she stands for, but I do not hate her. And neither should you."
+
+>And I want more Americans who demand these kinds of debates for the sake of our democracy. Just ideas against ideas, let them fight it out, and if you lose, come back with better ideas.
+
+>Tony was right. A rumble can be clenched by a fair fight if you've got the guts to risk that. Are millions of Americans ready to start fighting fair for the sake of our democracy? For the sake of solving common problems we all face?
+
 ## Rorty and Foucault 
 
 from the [New Yorker](https://www.newyorker.com/culture/cultural-comment/richard-rortys-philosophical-argument-for-national-pride):
