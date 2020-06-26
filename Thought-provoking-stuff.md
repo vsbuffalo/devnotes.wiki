@@ -181,3 +181,12 @@ http://www.startribune.com/mpls-schools-to-make-suspending-children-of-color-mor
 ## Cancel Culture
 
  - [On Trashing](https://www.jofreeman.com/joreen/trashing.htm)
+
+## Baldwin on Purity
+
+In an [*Esquire*](https://classic.esquire.com/article/1961/5/1/the-black-boy-looks-at-the-white-boy-norman-mailer) piece in response to Mailer's work:
+
+> For, exactly because he knew better and in exactly the same way that no one can become more lewdly vicious than an imitation libertine, Norman felt compelled to carry their mystique further than they had, to be more “hip,” or more “beat,” to dominate, in fact, their dreaming field; and since this mystique depended on a total rejection of life, and insisted on the fulfillment of an infantile dream of love, the mystique could only be extended into violence. **No one is more dangerous than he who imagines himself pure in heart; for his purity, by definition, is unassailable.**
+
+Quoted in this essay about [punk](https://lareviewofbooks.org/article/guilty-of-being-white/#).
+
