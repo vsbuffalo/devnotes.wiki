@@ -25,3 +25,9 @@ An old therapist, that looked rather like Colonel Sanders of chicken-bucket-fame
 A physician poet, he has some incredible work. Below are some favorites: 
 
 - [A Cold Front](https://www.poetryfoundation.org/poetrymagazine/browse?contentId=22429)
+
+## Langston Hughes
+
+ - [I look at the world](https://www.poetryfoundation.org/poetrymagazine/poems/52005/i-look-at-the-world).
+
+ - [I, too](https://www.poetryfoundation.org/poems/47558/i-too) — Hughes' reply to Walt Whitman's [I Hear America Singing](https://www.poetryfoundation.org/poems/46480/i-hear-america-singing)
