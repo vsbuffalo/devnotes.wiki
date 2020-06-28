@@ -4,7 +4,7 @@ A starting place: Mark Yakich on [*What is a Poem?*](https://www.theatlantic.com
 
 An old therapist, that looked rather like Colonel Sanders of chicken-bucket-fame, handed me his collection of "mindfulness poems" —including some Wendell Berry and Mary Oliver— which I connected to as a biologist through their rich imagery and similar infatuation of the natural world. But my appreciation of poetry comes in waves; often when my mind needs a calmness during a rough period of life (the type a therapist helps with), or, perhaps, when a global pandemic withers away at what it means to be human, or when it's clear our nation can only find its way through by turning back towards its greatest poet. So, here are some notes.
 
-## Whitman
+## Walt Whitman
 
  - Charlie Rose interviews Ginsberg, Olds, and Kinnell [on Whitman's poetry, on the 100th anniversary of his death](https://www.youtube.com/watch?v=2M5O3_FYB4A). Be sure to listen to Sharon Old's [reading](https://youtu.be/2M5O3_FYB4A?t=484) of a passage of *Song of Myself*, and perhaps read some of her [excellent poetry](https://www.poetryfoundation.org/poetrymagazine/browse?contentId=36723).
 
