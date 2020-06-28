@@ -6,7 +6,7 @@ An old therapist, that looked rather like Colonel Sanders of chicken-bucket-fame
 
 ## Walt Whitman
 
- > "I can conceive of no better service than boldly exposing the weakness, liabilities and infinite corruptions of democracy." (from *Democratic Vistas*
+ - "I can conceive of no better service than boldly exposing the weakness, liabilities and infinite corruptions of democracy." (from *Democratic Vistas*)
 
  - Charlie Rose interviews Ginsberg, Olds, and Kinnell [on Whitman's poetry, on the 100th anniversary of his death](https://www.youtube.com/watch?v=2M5O3_FYB4A). Be sure to listen to Sharon Old's [reading](https://youtu.be/2M5O3_FYB4A?t=484) of a passage of *Song of Myself*, and perhaps read some of her [excellent poetry](https://www.poetryfoundation.org/poetrymagazine/browse?contentId=36723).
 
