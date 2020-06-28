@@ -6,7 +6,7 @@ An old therapist, that looked rather like Colonel Sanders of chicken-bucket-fame
 
 ## Whitman
 
- - Charlie Rose interviews Ginsberg, Olds, and Kinnell [on Whitman's poetry, on the 100th anniversary of his death](https://www.youtube.com/watch?v=2M5O3_FYB4A).
+ - Charlie Rose interviews Ginsberg, Olds, and Kinnell [on Whitman's poetry, on the 100th anniversary of his death](https://www.youtube.com/watch?v=2M5O3_FYB4A). Be sure to listen to Sharon Old's [reading](https://youtu.be/2M5O3_FYB4A?t=484) of a passage of *Song of Myself*, and perhaps read some of her [excellent poetry](https://www.poetryfoundation.org/poetrymagazine/browse?contentId=36723).
 
  - [Whitman Web](https://iwp.uiowa.edu/whitmanweb/en/writings/song-of-myself/section-1) has useful writeups of *Leaves of Grass* that help with interpretation. 
 
