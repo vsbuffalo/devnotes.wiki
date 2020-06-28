@@ -16,6 +16,10 @@ An old therapist, that looked rather like Colonel Sanders of chicken-bucket-fame
 > 
 > Because the vast sweep of democracy is still incomplete even in America today, because revolutionaries seeking to break old fetters are still foiled in Europe and Asia, because the physical life of the Brooklyn ferries and the Broadway street cars and the Mississippi river banks and the still fresh battlefields of World War II continue to pulse with the same heartbeats of humanity as in Whitman’s time, his poetry strikes us now with the same immediacy it must have awakened in its earliest readers in the 1850s.
 
+ - Richard Rorty's *Achieving Our Country* praises Whitman's (and John Dewey's) views of how to achieve a better American society. From *The Atlantic*'s [review of Rorty's book](https://www.theatlantic.com/magazine/archive/1998/04/the-next-left/306010/):
+
+> The answer, Rorty says, is to emulate the model of politically engaged intellectuals of the past. The two examples he gives are the pragmatist philosopher John Dewey and the poet Walt Whitman. For Rorty, the America we should be trying to achieve is a fair and classless society, one that looks for its ultimate authority not to God or a monarchy or even to some abstract notion of Nationhood, but rather to an ever-mutable democratic consensus. Developing this consensus, as both Whitman and Dewey understood, requires more than cynical commentary or rueful disengagement—it requires intellectual labor and hard political work. With effort and engagement, Rorty writes, a good society is possible, but without them, he warns, a permanently caste-ridden society—or, ultimately, even a totalitarian one—is also possible.
+
 ## William Carlos Williams
 
 A physician poet, he has some incredible work. Below are some favorites: 
