@@ -6,6 +6,8 @@ An old therapist, that looked rather like Colonel Sanders of chicken-bucket-fame
 
 ## Walt Whitman
 
+ - US Poet Laureate Robert Hass on Leaves of Grass, "I think it sits right next The Bill of Rights and the Declaration of Independence as one of the most powerful documents of American culture [...] because it brought together so many things in the 19th Century around certain ideas of what this country was and could be... that it ought to celebrate and not be afraid of its diversity."
+
  - "I can conceive of no better service than boldly exposing the weakness, liabilities and infinite corruptions of democracy." (from *Democratic Vistas*)
 
  - Charlie Rose interviews Ginsberg, Olds, and Kinnell [on Whitman's poetry, on the 100th anniversary of his death](https://www.youtube.com/watch?v=2M5O3_FYB4A). Be sure to listen to Sharon Old's [reading](https://youtu.be/2M5O3_FYB4A?t=484) of a passage of *Song of Myself*, and perhaps read some of her [excellent poetry](https://www.poetryfoundation.org/poetrymagazine/browse?contentId=36723).
@@ -34,6 +36,23 @@ A physician poet, he has some incredible work. Below are some favorites:
 
  - [I, too](https://www.poetryfoundation.org/poems/47558/i-too) — Hughes' reply to Walt Whitman's [I Hear America Singing](https://www.poetryfoundation.org/poems/46480/i-hear-america-singing)
 
+## Mary Oliver
+
+My first real favorite poet, alongside Wendell Berry.
+
+Mary on writing, in *Sand Dabs, One* in *Blue Pastures*:
+
+> Lists, and verbs, will carry you many a dry mile.
+>
+> To imitate or not to imitate — the question is easily satisfied. The perils of not imitating are greater than the perils of imitating.
+>
+> Always remember — the speaker doesn’t do it. The words do it.
+>
+> Look for verbs of muscle, adjectives of exactitude.
+>
+> The idea must drive the words. When the words drive the idea, it’s all floss and gloss, elaboration, air bubbles, dross, pomp, frump, strumpeting.
+> 
+> Don’t close the poem as you opened it, unless your name is Blake and you have written a poem about a Tyger.
 
 ## Random Collection
 
