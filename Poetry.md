@@ -8,10 +8,6 @@ An old therapist, that looked rather like Colonel Sanders of chicken-bucket-fame
 
  - "I can conceive of no better service than boldly exposing the weakness, liabilities and infinite corruptions of democracy." (from *Democratic Vistas*)
 
-## Random Collection
-
- - [Insect Life of Florida](https://www.poetryfoundation.org/poetrymagazine/poems/36452/insect-life-of-florida) by Lynda Hull.
-
  - Charlie Rose interviews Ginsberg, Olds, and Kinnell [on Whitman's poetry, on the 100th anniversary of his death](https://www.youtube.com/watch?v=2M5O3_FYB4A). Be sure to listen to Sharon Old's [reading](https://youtu.be/2M5O3_FYB4A?t=484) of a passage of *Song of Myself*, and perhaps read some of her [excellent poetry](https://www.poetryfoundation.org/poetrymagazine/browse?contentId=36723).
 
  - [Whitman Web](https://iwp.uiowa.edu/whitmanweb/en/writings/song-of-myself/section-1) has useful writeups of *Leaves of Grass* that help with interpretation. 
@@ -37,3 +33,9 @@ A physician poet, he has some incredible work. Below are some favorites:
  - [I look at the world](https://www.poetryfoundation.org/poetrymagazine/poems/52005/i-look-at-the-world).
 
  - [I, too](https://www.poetryfoundation.org/poems/47558/i-too) — Hughes' reply to Walt Whitman's [I Hear America Singing](https://www.poetryfoundation.org/poems/46480/i-hear-america-singing)
+
+
+## Random Collection
+
+ - [Insect Life of Florida](https://www.poetryfoundation.org/poetrymagazine/poems/36452/insect-life-of-florida) by Lynda Hull.
+
