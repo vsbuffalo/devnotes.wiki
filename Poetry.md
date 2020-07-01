@@ -59,3 +59,5 @@ Mary on writing, in *Sand Dabs, One* in *Blue Pastures*:
  - [Insect Life of Florida](https://www.poetryfoundation.org/poetrymagazine/poems/36452/insect-life-of-florida) by Lynda Hull.
 
  - [First Light Edging Cirrus](https://poets.org/poem/first-light-edging-cirrus) by Jane Hirshfield (shared by my friend Mary)
+
+ - [Galway Kinnell's *Saint Francis and the Sow*](https://www.poetryfoundation.org/poems/42683/saint-francis-and-the-sow). [Here is a young Galway](https://www.youtube.com/watch?v=yBJ3Llp_Lj8) reading this poem. (shared by my friend Mary).
