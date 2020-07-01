@@ -58,3 +58,4 @@ Mary on writing, in *Sand Dabs, One* in *Blue Pastures*:
 
  - [Insect Life of Florida](https://www.poetryfoundation.org/poetrymagazine/poems/36452/insect-life-of-florida) by Lynda Hull.
 
+ - [First Light Edging Cirrus](https://poets.org/poem/first-light-edging-cirrus) by Jane Hirshfield (shared by my friend Mary)
