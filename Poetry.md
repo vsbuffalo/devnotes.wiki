@@ -61,3 +61,5 @@ Mary on writing, in *Sand Dabs, One* in *Blue Pastures*:
  - [First Light Edging Cirrus](https://poets.org/poem/first-light-edging-cirrus) by Jane Hirshfield (shared by my friend Mary)
 
  - [Galway Kinnell's *Saint Francis and the Sow*](https://www.poetryfoundation.org/poems/42683/saint-francis-and-the-sow). [Here is a young Galway](https://www.youtube.com/watch?v=yBJ3Llp_Lj8) reading this poem. (shared by my friend Mary).
+
+ - [Booker T. and W.E.B.](https://www.poetryfoundation.org/poems/47690/booker-t-and-web) by Dudley Randall. [Du Bois's debate with Stoddard](https://www.newyorker.com/magazine/2019/08/26/when-w-e-b-du-bois-made-a-laughingstock-of-a-white-supremacist) shows another angle of the Booker T. vs W.E.B. disagreement; Stoddard, a eugenicist and white supremacist used Booker T's arguments against Du Bois on stage. The debate ended with Stoddard being humiliated by Du Bois.
