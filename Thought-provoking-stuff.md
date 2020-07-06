@@ -190,3 +190,7 @@ In an [*Esquire*](https://classic.esquire.com/article/1961/5/1/the-black-boy-loo
 
 Quoted in this essay about [punk](https://lareviewofbooks.org/article/guilty-of-being-white/#).
 
+## Nietzsche 
+
+ - [Nietzsche on history](https://www.forbes.com/sites/stratfor/2017/08/29/a-nietzschean-lesson-on-the-use-and-abuse-of-history/#2eb462ba4afc)
+
