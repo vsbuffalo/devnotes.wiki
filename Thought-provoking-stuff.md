@@ -194,3 +194,8 @@ Quoted in this essay about [punk](https://lareviewofbooks.org/article/guilty-of-
 
  - [Nietzsche on history](https://www.forbes.com/sites/stratfor/2017/08/29/a-nietzschean-lesson-on-the-use-and-abuse-of-history/#2eb462ba4afc)
 
+## On Publishing
+
+ - [The Economist's piece on hyperauthorship](https://www.economist.com/science-and-technology/2016/11/24/why-research-papers-have-so-many-authors).
+
+ - [*Over-optimization of academic publishing metrics: observing Goodhart’s Law in action*](https://academic.oup.com/gigascience/article/8/6/giz053/5506490) interesting article with good lit review / references. 
