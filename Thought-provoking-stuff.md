@@ -199,3 +199,9 @@ Quoted in this essay about [punk](https://lareviewofbooks.org/article/guilty-of-
  - [The Economist's piece on hyperauthorship](https://www.economist.com/science-and-technology/2016/11/24/why-research-papers-have-so-many-authors).
 
  - [*Over-optimization of academic publishing metrics: observing Goodhart’s Law in action*](https://academic.oup.com/gigascience/article/8/6/giz053/5506490) interesting article with good lit review / references. 
+
+## Karl Popper on Hegel
+
+> Hegel, installed from above, by the powers that be, as the certified Great Philosopher, was a flat-headed, insipid, nauseating, illiterate charlatan, who reached the pinnacle of audacity in scribbling together and dishing up the craziest mystifying nonsense. This nonsense has been noisily proclaimed as immortal wisdom by mercenary followers and readily accepted as such by all fools, who thus joined into as perfect a chorus of admiration as had ever been heard before. The extensive field of spiritual influence with which Hegel was furnished by those in power has enabled him to achieve the intellectual corruption of a whole generation.
+
+From this [*The Open Society and Its Enemies*](https://en.wikipedia.org/wiki/The_Open_Society_and_Its_Enemies).
