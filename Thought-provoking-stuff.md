@@ -200,6 +200,10 @@ Quoted in this essay about [punk](https://lareviewofbooks.org/article/guilty-of-
 
  - [*Over-optimization of academic publishing metrics: observing Goodhart’s Law in action*](https://academic.oup.com/gigascience/article/8/6/giz053/5506490) interesting article with good lit review / references. 
 
+## On Objectivity in Journalism
+
+- The Economist [on objectivity in journalism](https://www.economist.com/books-and-arts/2020/07/15/how-objectivity-in-journalism-became-a-matter-of-opinion?).
+
 ## Karl Popper on Hegel
 
 > Hegel, installed from above, by the powers that be, as the certified Great Philosopher, was a flat-headed, insipid, nauseating, illiterate charlatan, who reached the pinnacle of audacity in scribbling together and dishing up the craziest mystifying nonsense. This nonsense has been noisily proclaimed as immortal wisdom by mercenary followers and readily accepted as such by all fools, who thus joined into as perfect a chorus of admiration as had ever been heard before. The extensive field of spiritual influence with which Hegel was furnished by those in power has enabled him to achieve the intellectual corruption of a whole generation.
