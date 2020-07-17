@@ -209,3 +209,7 @@ Quoted in this essay about [punk](https://lareviewofbooks.org/article/guilty-of-
 > Hegel, installed from above, by the powers that be, as the certified Great Philosopher, was a flat-headed, insipid, nauseating, illiterate charlatan, who reached the pinnacle of audacity in scribbling together and dishing up the craziest mystifying nonsense. This nonsense has been noisily proclaimed as immortal wisdom by mercenary followers and readily accepted as such by all fools, who thus joined into as perfect a chorus of admiration as had ever been heard before. The extensive field of spiritual influence with which Hegel was furnished by those in power has enabled him to achieve the intellectual corruption of a whole generation.
 
 From this [*The Open Society and Its Enemies*](https://en.wikipedia.org/wiki/The_Open_Society_and_Its_Enemies). [A nice summary here](https://philosophynow.org/issues/38/The_Open_Society_Revisited).
+
+## Afrofuturism 
+
+ - [C. Brandon Ogbunu on Afrofuturism](https://www.wired.com/story/how-afrofuturism-can-help-the-world-mend/).
