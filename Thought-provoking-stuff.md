@@ -213,3 +213,9 @@ From this [*The Open Society and Its Enemies*](https://en.wikipedia.org/wiki/The
 ## Afrofuturism 
 
  - [C. Brandon Ogbunu on Afrofuturism](https://www.wired.com/story/how-afrofuturism-can-help-the-world-mend/).
+
+## Sexism and the Sciences
+
+I enjoyed this quote from Neil de Grass Tyson (context from his Wikipedia page):
+
+> In 2005, at a conference at the National Academy of Sciences, Tyson responded to a question about whether genetic differences might keep women from working as scientists. He said that his goal to become an astrophysicist was "...hands down the path of most resistance through the forces ... of society". He continued: "My life experience tells me, when you don’t find blacks in the sciences, when you don’t find women in the sciences, I know these forces are real and I had to survive them in order to get where I am today. So before we start talking about genetic differences, you gotta come up with a system where there’s equal opportunity. Then we can start having that conversation."[72]
