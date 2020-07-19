@@ -226,4 +226,4 @@ The [motto of the Royal Society](https://royalsociety.org/about-us/history/).
 
 ## Mohism
 
-An interesting philosophy ([SEP](https://plato.stanford.edu/entries/mohism/)), the first for form of Consequentialism. Parts of his political philosopher are quite prescient (universal love 'jian ai', emphasis on differences in values as the basis of political conflict).
+An interesting philosophy ([SEP](https://plato.stanford.edu/entries/mohism/)), includes the first form of Consequentialism. Parts of his political philosopher are quite prescient (universal love 'jian ai', emphasis on differences in values as the basis of political conflict).
