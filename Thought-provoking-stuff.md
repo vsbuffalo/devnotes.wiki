@@ -1,3 +1,5 @@
+
+
 ## Steelmanning and Ideological Turing Tests
 
 Both [steelmanning](https://themerelyreal.wordpress.com/2012/12/07/steelmanning/) and [ideological Turing tests](https://www.lesswrong.com/posts/KjdP2WjWng6skwbY7/imitation-is-the-sincerest-form-of-argument) are ways to have better arguments. 
@@ -227,3 +229,7 @@ The [motto of the Royal Society](https://royalsociety.org/about-us/history/).
 ## Mohism
 
 An interesting philosophy ([SEP](https://plato.stanford.edu/entries/mohism/)), includes the first form of Consequentialism. Parts of his political philosopher are quite prescient (universal love 'jian ai', emphasis on differences in values as the basis of political conflict).
+
+## Marlene Zuk
+
+I'm a huge fan of Marlene Zuk. Her book *Sexual Selections* is fantastic. I also enjoyed her [TED Talk](https://www.ted.com/talks/marlene_zuk_what_we_learn_from_insects_sex_lives) and this [LA Times article debunking gender differences preventing women from being scientists](https://www.latimes.com/opinion/op-ed/la-oe-zuk-biology-isnt-keeping-women-away-from-science-20180311-story.html).
