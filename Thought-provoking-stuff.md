@@ -57,6 +57,10 @@ From the New Yorker's Louis Menand on [Orwell's 1984](https://www.newyorker.com/
 
 https://theconversation.com/after-charlottesville-how-we-define-tolerance-becomes-a-key-question-83793 — I pretty much love everything PGS writes...
 
+## Is Science slowing down?
+
+Takes from [The Atlantic](https://www.theatlantic.com/science/archive/2018/11/diminishing-returns-science/575665/) and [Scott Alexander](https://drive.google.com/file/d/1CLBYmVsie-dC837lmdU5roUq5ad8CAGR/view).
+
 ## Cotton's op-ed, safetyism, free-speech activists, and contextualists 
 
 > But another potential problem runs in the opposite direction: What if Haidt and Lukianoff’s framework is applied too broadly, far beyond the boundaries of the liberal-arts campus? If the free-speech stalwarts worry about the narrowing of debate, then their critics worry about a dogmatic and overzealous kind of broadening. These critics—call them “contextualists”—are interested not in dismantling the bedrock value of free expression but in weighing it against other values. What if the arbiters of national discourse are so determined to let a thousand flowers bloom, so insistent that the marketplace of ideas can solve any problem, that they will come to see everything, even unvarnished overtures toward fascism, as so much constructive disagreement?
