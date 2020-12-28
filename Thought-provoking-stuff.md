@@ -237,3 +237,7 @@ An interesting philosophy ([SEP](https://plato.stanford.edu/entries/mohism/)), i
 ## Marlene Zuk
 
 I'm a huge fan of Marlene Zuk. Her book *Sexual Selections* is fantastic. I also enjoyed her [TED Talk](https://www.ted.com/talks/marlene_zuk_what_we_learn_from_insects_sex_lives) and this [LA Times article debunking gender differences preventing women from being scientists](https://www.latimes.com/opinion/op-ed/la-oe-zuk-biology-isnt-keeping-women-away-from-science-20180311-story.html).
+
+## Twain on reasoning
+
+"I am quite sure now that often, very often, in matters concerning religion and politics a man's reasoning powers are not above the monkey's."
