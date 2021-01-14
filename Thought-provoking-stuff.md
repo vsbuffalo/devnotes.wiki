@@ -241,3 +241,7 @@ I'm a huge fan of Marlene Zuk. Her book *Sexual Selections* is fantastic. I also
 ## Twain on reasoning
 
 "I am quite sure now that often, very often, in matters concerning religion and politics a man's reasoning powers are not above the monkey's."
+
+## Flatness and Why Everything's Broken
+
+Alana Newhouse on [*flatness* and why everything's broken](https://www.tabletmag.com/sections/news/articles/everything-is-broken).
