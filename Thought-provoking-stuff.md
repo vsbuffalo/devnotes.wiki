@@ -258,3 +258,7 @@ Looks to be a fascinating [book](https://www.amazon.com/Conflict-Not-Abuse-Overs
 - Folks with ASD are over-represented in the [criminal justice system for a particular type of crime](https://www.themarshallproject.org/2017/05/31/downloading-a-nightmare).
 
 - [Schizophrenia and CVNs](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3329988/).
+
+## Sars-Cov-2
+
+- https://www.technologyreview.com/2021/06/29/1027290/gain-of-function-risky-bat-virus-engineering-links-america-to-wuhan/
