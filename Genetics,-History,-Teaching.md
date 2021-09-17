@@ -1,0 +1,9 @@
+I think that geneticists must teach the nasty eugenic and racist parts of our field's history. Here are some quotes.
+
+From Pearson: 
+
+- "...there is no institution more capable of impartial statistical inquiry than the Galton Laboratory. We have no axes to grind…we are paid by nobody to reach results of a given bias ... we have no political, no religious and no social prejudices..."
+
+- "intelligence can be aided and be trained, but no training or education can create it. You must breed it."
+
+- "The climax culminated in Galton’s preaching of Eugenics, and his foundation of the Eugenics Professorship. Did I say ‘culmination’? No, that lies rather in the future, perhaps with Reichskanzler Hitler and his proposals to regenerate the German people. In Germany a vast experiment is in hand, and some of you may live to see its results. If it fails it will not be for want of enthusiasm, but rather because the Germans are only just starting the study of mathematical statistics in the modern sense!" (there's [more context here](https://www.google.com/books/edition/Statistical_Visions_in_Time/rlBUTabMo4wC?hl=en&gbpv=1&dq=%22The+climax+culminated+in+Galton%E2%80%99s+preaching+of+Eugenics,+and+his+foundation+of+the+Eugenics+Professorship.+Did+I+say+%E2%80%98culmination%E2%80%99%3F+No,+that+lies+rather+in+the+future,+perhaps+with+Reichskanzler+Hitler+and+his+proposals+to&pg=PA185&printsec=frontcover))
