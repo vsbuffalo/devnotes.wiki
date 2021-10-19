@@ -10,4 +10,6 @@ From Pearson:
 
 ## Identity and Advocacy 
 
-- Autism advocates [argue](https://www.spectrumnews.org/news/backlash-from-autistic-community-pauses-research-exposes-communication-gaps/) against genetic studies that could be used for prenatal tests.
+- Autism advocates [argue](https://www.spectrumnews.org/news/backlash-from-autistic-community-pauses-research-exposes-communication-gaps/) against genetic studies that could be used for prenatal tests. Interesting quote:
+
+> “Speaking as an uncle of a low-functioning autistic niece, I worry that therapies for the families that are desperately seeking to improve the quality of life of their disabled children will be ‘paused’ as a result,” Evan Eichler, professor of genome sciences at the University of Washington in Seattle, wrote in an email to Spectrum.
