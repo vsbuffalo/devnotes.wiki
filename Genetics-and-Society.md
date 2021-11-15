@@ -6,3 +6,10 @@ Some Harvard Law Review articles on this: [1](https://harvardlawreview.org/2021/
 
 [Curlander v. Bio-Sciences Labratories ruling](https://law.justia.com/cases/california/court-of-appeal/3d/106/811.html).
 
+## Genetic Enhancements, therapy, etc.
+
+- ["Should we Regulate Genetic Advantage"](https://medium.com/@acflewis/should-we-regulate-genetic-advantage-295d5686ed4d) by Anna Lewis.
+
+## Sociogenomics
+
+- ["The Genes We're Dealt"](https://aeon.co/essays/social-genomics-can-combat-inequality-or-be-used-to-justify-it) by Erik Parens.
