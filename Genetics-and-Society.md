@@ -1,6 +1,6 @@
 ## Art, Disability, and Genetics
 
-I could spend a whole day thinking about the intersection of disability, society, and art in the context of [Andrew Wyeth's painting "Christina's World"](https://www.moma.org/collection/works/78455). Painter Wyeth's subject is his neighbor Christina, who contemporary critics and geneticists suspect had Charcot Marie Tooth disease. There are layers upon layers of introspection possible around this painting (see the video on the MOMA page, as well as this [TikTok[(https://www.tiktok.com/@tatyanaaboutart/video/7047030904610376965)).
+I could spend a whole day thinking about the intersection of disability, society, and art in the context of [Andrew Wyeth's painting "Christina's World"](https://www.moma.org/collection/works/78455). Painter Wyeth's subject is his neighbor Christina, who contemporary critics and geneticists suspect had Charcot Marie Tooth disease. There are layers upon layers of introspection possible around this painting (see the video on the MOMA page, as well as this [TikTok](https://www.tiktok.com/@tatyanaaboutart/video/7047030904610376965)).
 
 ## Reproductive Rights and Trait-Selection Laws
 
