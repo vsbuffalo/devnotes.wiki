@@ -1,5 +1,5 @@
 
-## Sex/Gender
+## Sex/Gender and Transphobia
 
 - On the NYT article *[Trump Administration Eyes Defining Transgender Out of Existence](https://twitter.com/vsbuffalo/status/1054038993086476288)*
 
