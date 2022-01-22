@@ -13,6 +13,8 @@
 
 - [RDR vs twin estimates of heritability](https://twitter.com/vsbuffalo/status/1374785050739306498)
 
+- [Heritability of various cancers](https://twitter.com/vsbuffalo/status/1437956677802758148)
+
 ## General evolutionary biology
 
 - [On mutation](https://twitter.com/vsbuffalo/status/1482066013143240704).
