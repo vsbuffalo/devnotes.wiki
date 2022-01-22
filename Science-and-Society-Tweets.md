@@ -11,6 +11,8 @@
 
 - [On Lancelot Hogben, RA Fisher, heritability and GxE](https://twitter.com/vsbuffalo/status/1438929965165137922)
 
+- [RDR vs twin estimates of heritability](https://twitter.com/vsbuffalo/status/1374785050739306498)
+
 ## General evolutionary biology
 
 - [On mutation](https://twitter.com/vsbuffalo/status/1482066013143240704).
