@@ -1,3 +1,12 @@
+## Genetic Diversity and Equality
+
+- [The timeless Dobzhansky quote](https://twitter.com/vsbuffalo/status/1214656639136985088).
+
+- [Contra Jordan Peterson and Goeffrey Miller](https://twitter.com/vsbuffalo/status/1450922106133172232).
+
+## Genetics and Law
+
+- [Eugenics and reproductive rights](https://twitter.com/vsbuffalo/status/1436003079606837252)
 
 ## Sex/Gender and Transphobia
 
@@ -15,6 +24,24 @@
 
 - [Heritability of various cancers](https://twitter.com/vsbuffalo/status/1437956677802758148) and further down, clarifying what [heritability means and doesn't](https://twitter.com/vsbuffalo/status/1437969775003521031).
 
+## Disability, Genetic Disorders
+
+- [Deafness on Martha's Vineyard](https://twitter.com/vsbuffalo/status/1453862979716325380), disability, and genetic founder effects.
+
+- [Andrew Wyeth's painting *Christina's World* and Charcot-Marie-Tooth](https://twitter.com/vsbuffalo/status/1481090304740499457)
+
+- [On disability in prisons](https://twitter.com/vsbuffalo/status/1453383840248983554)
+
+- I love this [Tom Siebers quote](https://twitter.com/vsbuffalo/status/1450926768827686918).
+
+## Mental Health, Academia, etc
+
+- In academia, [Part I](https://twitter.com/vsbuffalo/status/1044613028975505408), [Part II](https://twitter.com/vsbuffalo/status/1420447458421706752)
+
+- [On subtweeting papers](https://twitter.com/vsbuffalo/status/1260626522622185472)
+
+- [On bullying in academia](https://twitter.com/vsbuffalo/status/1352756443003293698)
+
 ## General evolutionary biology
 
-- [On mutation](https://twitter.com/vsbuffalo/status/1482066013143240704).
+- [On mutation, fitness, and causality](https://twitter.com/vsbuffalo/status/1482066013143240704)
