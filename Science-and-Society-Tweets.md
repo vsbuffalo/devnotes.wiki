@@ -1,3 +1,5 @@
+One thing I don't like about Twitter is that some thoughts I've had on subjects get lost in the abyss with time (unlike a blog, which keeps a tidy record of them). Here are some tweets on topics I care about.
+
 ## Genetic Diversity and Equality
 
 - [The timeless Dobzhansky quote](https://twitter.com/vsbuffalo/status/1214656639136985088).
