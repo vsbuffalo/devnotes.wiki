@@ -1,10 +1,12 @@
 One thing I don't like about Twitter is that some thoughts I've had on subjects get lost in the abyss with time (unlike a blog, which keeps a tidy record of them). Here are some tweets on topics I care about.
 
-## Genetic Diversity and Equality
+## Genetic Diversity, Equality, Racism
 
 - [The timeless Dobzhansky quote](https://twitter.com/vsbuffalo/status/1214656639136985088).
 
 - [Contra Jordan Peterson and Goeffrey Miller](https://twitter.com/vsbuffalo/status/1450922106133172232).
+
+- [On the racism of early population geneticists](https://twitter.com/vsbuffalo/status/1268639096311648256) and the "it was just their era" argument.
 
 ## Genetics and Law
 
