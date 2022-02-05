@@ -252,6 +252,9 @@ Looks to be a fascinating [book](https://www.amazon.com/Conflict-Not-Abuse-Overs
 
 > In a world where abusers are known to deceptively deploy the language of trauma and abuse to avoid accountability, and where abusers are sometimes legitimately traumatized people themselves, and where post-traumatic responses can distort and amplify conflict between parties, and where all of these realities affect community health and complicate accountability and healing, how is the community to discern the right course of action? That’s the question of this book, and it proposes that it’s irresponsible to simply take an aggrieved person’s interpretation at face value, and to think and behave the way they want us to, without getting a fuller picture of what’s going on. Because there are many situations where what an aggrieved person is suggesting is not just.
 
+## Dialetical Materialism 
+
+- https://www.marxists.org/archive/trotsky/1925/09/science.htm
 
 ## Mental Health
 
