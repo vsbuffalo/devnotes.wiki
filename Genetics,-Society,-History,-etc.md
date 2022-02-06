@@ -8,6 +8,10 @@ From Pearson:
 
 - "The climax culminated in Galton’s preaching of Eugenics, and his foundation of the Eugenics Professorship. Did I say ‘culmination’? No, that lies rather in the future, perhaps with Reichskanzler Hitler and his proposals to regenerate the German people. In Germany a vast experiment is in hand, and some of you may live to see its results. If it fails it will not be for want of enthusiasm, but rather because the Germans are only just starting the study of mathematical statistics in the modern sense!" (there's [more context here](https://www.google.com/books/edition/Statistical_Visions_in_Time/rlBUTabMo4wC?hl=en&gbpv=1&dq=%22The+climax+culminated+in+Galton%E2%80%99s+preaching+of+Eugenics,+and+his+foundation+of+the+Eugenics+Professorship.+Did+I+say+%E2%80%98culmination%E2%80%99%3F+No,+that+lies+rather+in+the+future,+perhaps+with+Reichskanzler+Hitler+and+his+proposals+to&pg=PA185&printsec=frontcover))
 
+## History of Science
+
+ - [The NYRB on Whig History of Science](https://www.nybooks.com/articles/2015/12/17/eye-present-whig-history-science/)
+
 ## Identity and Advocacy 
 
 - Autism advocates [argue](https://www.spectrumnews.org/news/backlash-from-autistic-community-pauses-research-exposes-communication-gaps/) against genetic studies that could be used for prenatal tests. Interesting quote:
