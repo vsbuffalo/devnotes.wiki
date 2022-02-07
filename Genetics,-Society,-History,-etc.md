@@ -10,9 +10,11 @@ From Pearson:
 
 ## Candidate Genes, Blind Optimism, etc
 
-- The MAOA and [5-httlpr](https://slatestarcodex.com/2019/05/07/5-httlpr-a-pointed-review/#:~:text=A%20meta%2Danalysis%20looked%20at,00002)%E2%80%9D.) era was wild. Note that this has modern costs still, e.g. alt-right people still cite MAOA studies that failed to replicate. [My snarky tweet on it](https://twitter.com/vsbuffalo/status/1490556643716653056).
+- The MAOA and [5-httlpr](https://slatestarcodex.com/2019/05/07/5-httlpr-a-pointed-review/) era was wild. Note that this has modern costs still, e.g. alt-right people still cite MAOA studies that failed to replicate. [My snarky tweet on it](https://twitter.com/vsbuffalo/status/1490556643716653056).
 
 - [Risch et al (1999)](https://pubmed.ncbi.nlm.nih.gov/10417292/) on autism "These results are most compatible with a model specifying a large number of loci (perhaps >/=15) and are less compatible with models specifying </=10 loci."
+
+- [Eric Turkheimer's thread on candidate genes and GWAS](https://twitter.com/ent3c/status/1490361527660326912)
 
 ## History of Science
 
