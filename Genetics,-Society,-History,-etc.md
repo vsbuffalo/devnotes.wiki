@@ -8,6 +8,12 @@ From Pearson:
 
 - "The climax culminated in Galton’s preaching of Eugenics, and his foundation of the Eugenics Professorship. Did I say ‘culmination’? No, that lies rather in the future, perhaps with Reichskanzler Hitler and his proposals to regenerate the German people. In Germany a vast experiment is in hand, and some of you may live to see its results. If it fails it will not be for want of enthusiasm, but rather because the Germans are only just starting the study of mathematical statistics in the modern sense!" (there's [more context here](https://www.google.com/books/edition/Statistical_Visions_in_Time/rlBUTabMo4wC?hl=en&gbpv=1&dq=%22The+climax+culminated+in+Galton%E2%80%99s+preaching+of+Eugenics,+and+his+foundation+of+the+Eugenics+Professorship.+Did+I+say+%E2%80%98culmination%E2%80%99%3F+No,+that+lies+rather+in+the+future,+perhaps+with+Reichskanzler+Hitler+and+his+proposals+to&pg=PA185&printsec=frontcover))
 
+## Candidate Genes, Blind Optimism, etc
+
+- The MAOA and [5-httlpr](https://slatestarcodex.com/2019/05/07/5-httlpr-a-pointed-review/#:~:text=A%20meta%2Danalysis%20looked%20at,00002)%E2%80%9D.) era was wild. Note that this has modern costs still, e.g. alt-right people still cite MAOA studies that failed to replicate. [My snarky tweet on it](https://twitter.com/vsbuffalo/status/1490556643716653056).
+
+- [Risch et al (1999)](https://pubmed.ncbi.nlm.nih.gov/10417292/) on autism "These results are most compatible with a model specifying a large number of loci (perhaps >/=15) and are less compatible with models specifying </=10 loci."
+
 ## History of Science
 
  - [The NYRB on Whig History of Science](https://www.nybooks.com/articles/2015/12/17/eye-present-whig-history-science/)
