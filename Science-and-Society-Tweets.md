@@ -8,6 +8,10 @@ One thing I don't like about Twitter is that some thoughts I've had on subjects 
 
 - [On the racism of early population geneticists](https://twitter.com/vsbuffalo/status/1268639096311648256) and the "it was just their era" argument.
 
+## PRS and IVF
+ 
+ - [On eugenics, PRS, and IVF](https://twitter.com/vsbuffalo/status/1380610065854394368)
+
 ## Genetics and Law
 
 - [Eugenics and reproductive rights](https://twitter.com/vsbuffalo/status/1436003079606837252)
