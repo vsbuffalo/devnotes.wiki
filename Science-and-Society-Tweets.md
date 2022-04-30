@@ -8,6 +8,10 @@ One thing I don't like about Twitter is that some thoughts I've had on subjects 
 
 - [On the racism of early population geneticists](https://twitter.com/vsbuffalo/status/1268639096311648256) and the "it was just their era" argument.
 
+## Bayesian Statistics
+
+- [A thread on Bayesian statistics and how doctors use it without doing the calculations](https://twitter.com/vsbuffalo/status/1384206226569924617).
+
 ## PRS and IVF
  
  - [On eugenics, PRS, and IVF](https://twitter.com/vsbuffalo/status/1380610065854394368)
