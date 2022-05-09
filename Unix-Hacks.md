@@ -2,7 +2,7 @@
 
 I do this in a strange (but I think safe) way: build up the commands you want to use to move the files using `find`, `awk`, and `sed`, then execute them with `xargs`. Here's an example:
 
-```
+```bash
 # make some test directories
 $ mkdir a_1 a_2 a_3
 # find all directories you want to move
