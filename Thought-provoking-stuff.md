@@ -12,6 +12,10 @@ Conor Friedersdorf's also has an [article on Steelmanning](https://www.theatlant
 >And I want more Americans who demand these kinds of debates for the sake of our democracy. Just ideas against ideas, let them fight it out, and if you lose, come back with better ideas.
 >Tony was right. A rumble can be clenched by a fair fight if you've got the guts to risk that. Are millions of Americans ready to start fighting fair for the sake of our democracy? For the sake of solving common problems we all face?
 
+## On Twitter and the Internet
+
+- [Chris Hayes's New Yorker article](https://www.newyorker.com/news/essay/on-the-internet-were-always-famous), which I heard about [here](http://bactra.org/weblog/dont-at-me.html)
+
 ## Rorty and Foucault 
 
 from the [New Yorker](https://www.newyorker.com/culture/cultural-comment/richard-rortys-philosophical-argument-for-national-pride):
