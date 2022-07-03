@@ -269,3 +269,7 @@ Looks to be a fascinating [book](https://www.amazon.com/Conflict-Not-Abuse-Overs
 ## Sars-Cov-2
 
 - https://www.technologyreview.com/2021/06/29/1027290/gain-of-function-risky-bat-virus-engineering-links-america-to-wuhan/
+
+## The 2020 Murder spike
+
+- MR on the [spike and protests](https://marginalrevolution.com/marginalrevolution/2022/06/what-caused-the-2020-spike-in-murders.html).
