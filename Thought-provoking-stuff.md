@@ -16,6 +16,10 @@ Conor Friedersdorf's also has an [article on Steelmanning](https://www.theatlant
 
 - [Chris Hayes's New Yorker article](https://www.newyorker.com/news/essay/on-the-internet-were-always-famous), which I heard about [here](http://bactra.org/weblog/dont-at-me.html)
 
+- From [https://www.nplusonemag.com/online-only/online-only/suspended-hell/](Suspended in Hell):
+
+> What makes Twitter so axiomatically hellish? It’s a place where even the most well-intentioned attempts at intellectually honest conversation inevitably devolve into misunderstanding and mutual contempt, like the fruit that crumbles into ash in the devils’ mouths in book 10 of Paradise Lost. It amplifies our simultaneous interdependency and alienation, the overtaking of meaningful political life by the triviality of the social. It is other people. But mostly Twitter is Hell because we—a “we” that, in Twitter’s universalizing idiom, outstretches optimistically or threateningly as if to envelop even those blessed souls who have never once logged on—make it so. It’s our own personal Hell, algorithmically articulated and given back to us, customized enough that I can complain to another very online friend about something that’s “all over Twitter” and he can reply, in confusion, “hmm, not my Twitter,” but shared enough that another friend can affirm, “on my Twitter too.” Pathetic fallacy subtends the most viral memes, either on the individual level (“it me”) or from the perspective of the willed collective of Twitter itself. 
+
 ## Rorty and Foucault 
 
 from the [New Yorker](https://www.newyorker.com/culture/cultural-comment/richard-rortys-philosophical-argument-for-national-pride):
