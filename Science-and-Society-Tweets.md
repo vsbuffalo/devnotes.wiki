@@ -20,6 +20,8 @@ One thing I don't like about Twitter is that some thoughts I've had on subjects 
 
 - [Eugenics and reproductive rights](https://twitter.com/vsbuffalo/status/1436003079606837252)
 
+- [Forensic DNA and "Phantom of Heilbronn"](https://twitter.com/vsbuffalo/status/1476596104187703298)
+
 ## Sex/Gender and Transphobia
 
 - On the NYT article *[Trump Administration Eyes Defining Transgender Out of Existence](https://twitter.com/vsbuffalo/status/1054038993086476288)*
