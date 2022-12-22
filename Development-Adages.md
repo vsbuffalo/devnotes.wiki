@@ -1,0 +1,2 @@
+ - If you rename a variable in a notebook (or anything with stored state), use `del` to delete the old reference.
+ - Plots of a ratio variable need to separately consider the numerator and denominator, as a check.
