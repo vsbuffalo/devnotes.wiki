@@ -9,3 +9,4 @@ In no particular order,
  - Everett and Jones, a solid BBQ shop
  - Boichik bagels *at Hirewire Coffee* on San Pablo. I went to the actual store and they weren't as good??
  - Monterey Market (>> BB)
+ - Detroit-style pizza at Gilman Brewing
