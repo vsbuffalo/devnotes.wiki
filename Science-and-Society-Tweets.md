@@ -28,6 +28,8 @@ One thing I don't like about Twitter is that some thoughts I've had on subjects 
 
 - On [anisogamy and arguments](https://twitter.com/vsbuffalo/status/1372953102505025539).
 
+- [Another take on the biology of sex and transphobic arguments](https://twitter.com/vsbuffalo/status/1646902678860206080)
+
 ## Heritability
 
 - [On heritability of fitness and the environment](https://twitter.com/vsbuffalo/status/1438213436635189249)
