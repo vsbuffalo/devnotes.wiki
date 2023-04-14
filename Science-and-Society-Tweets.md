@@ -8,6 +8,10 @@ One thing I don't like about Twitter is that some thoughts I've had on subjects 
 
 - [On the racism of early population geneticists](https://twitter.com/vsbuffalo/status/1268639096311648256) and the "it was just their era" argument.
 
+## Politicization of Science
+
+- [Contra the polarization of science and covid origins](https://twitter.com/vsbuffalo/status/1635316402000375809)
+
 ## Bayesian Statistics
 
 - [A thread on Bayesian statistics and how doctors use it without doing the calculations](https://twitter.com/vsbuffalo/status/1384206226569924617).
