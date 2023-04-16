@@ -10,3 +10,4 @@ In no particular order,
  - Boichik bagels *at Hirewire Coffee* on San Pablo. I went to the actual store and they weren't as good??
  - Monterey Market (>> BB)
  - Detroit-style pizza at Gilman Brewing
+ - *eye-roll* I guess Berkeley Bowl is great (required watching are these moments [1](https://youtu.be/PUFQouwqbe8?t=230) and [2](https://youtu.be/PUFQouwqbe8?t=836) and [3](https://youtu.be/PUFQouwqbe8?t=411))
